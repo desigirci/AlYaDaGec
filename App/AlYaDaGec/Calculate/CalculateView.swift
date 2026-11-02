@@ -1,0 +1,73 @@
+import SwiftUI
+import AlYaDaGecCore
+
+struct CalculateView: View {
+    @Bindable var vm: CalculateViewModel
+    var onScan: (() -> Void)?
+    var onSave: (() -> Void)?
+
+    var body: some View {
+        Form {
+            Section {
+                ResultCard(result: vm.result)
+                    .listRowInsets(EdgeInsets())
+                    .listRowBackground(Color.clear)
+            }
+
+            Section("Product") {
+                HStack {
+                    TextField("Barcode", text: $vm.barcode)
+                        .keyboardType(.numberPad)
+                    if let onScan {
+                        Button(action: onScan) {
+                            Label("Scan", systemImage: "barcode.viewfinder")
+                        }
+                        .buttonStyle(.borderless)
+                    }
+                }
+                TextField("Name (optional)", text: $vm.name)
+            }
+
+            Section("Prices (CAD)") {
+                moneyField("Buy price", text: $vm.buyText)
+                moneyField("Expected sell price", text: $vm.sellText)
+                moneyField("Shipping cost", text: $vm.shippingText)
+                HStack {
+                    Text("Quantity")
+                    TextField("1", text: $vm.quantityText)
+                        .keyboardType(.numberPad)
+                        .multilineTextAlignment(.trailing)
+                }
+            }
+
+            Section("Sell on") {
+                Picker("Platform", selection: $vm.platform) {
+                    ForEach(Platform.allCases, id: \.self) { Text($0.displayName).tag($0) }
+                }
+                .pickerStyle(.menu)
+            }
+
+            Section {
+                Button {
+                    onSave?()
+                } label: {
+                    Label("Save item", systemImage: "tray.and.arrow.down")
+                        .frame(maxWidth: .infinity)
+                }
+                .disabled(vm.result == nil)
+                Button("Clear", role: .destructive) { vm.reset() }
+                    .frame(maxWidth: .infinity)
+            }
+        }
+        .scrollDismissesKeyboard(.interactively)
+    }
+
+    private func moneyField(_ title: String, text: Binding<String>) -> some View {
+        HStack {
+            Text(title)
+            TextField("$0.00", text: text)
+                .keyboardType(.decimalPad)
+                .multilineTextAlignment(.trailing)
+        }
+    }
+}
