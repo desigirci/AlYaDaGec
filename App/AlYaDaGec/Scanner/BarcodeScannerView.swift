@@ -7,8 +7,9 @@ struct BarcodeScannerView: UIViewControllerRepresentable {
     let onScan: (String) -> Void
 
     /// False on the simulator and on devices without a supported camera.
+    /// Deliberately ignores camera permission so a user who denied access can still reach the "Open Settings" help.
     @MainActor static var isAvailable: Bool {
-        DataScannerViewController.isSupported && DataScannerViewController.isAvailable
+        DataScannerViewController.isSupported
     }
 
     static var cameraDenied: Bool {

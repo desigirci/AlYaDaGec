@@ -5,6 +5,7 @@ struct SettingsView: View {
     @Bindable var model: SettingsModel
     var isPro: Bool
     var onNeedPro: () -> Void
+    @State private var resetToken = 0
 
     var body: some View {
         Form {
@@ -40,11 +41,14 @@ struct SettingsView: View {
             }
 
             Section {
-                Button("Reset fees to defaults", role: .destructive) { model.resetFees() }
+                Button("Reset fees to defaults", role: .destructive) {
+                    model.resetFees()
+                    resetToken += 1
+                }
             }
         }
         // Rebuild fields after a reset so they show the defaults again.
-        .id(model.settings.fees.count)
+        .id(resetToken)
         .scrollDismissesKeyboard(.interactively)
         .toolbar {
             ToolbarItemGroup(placement: .keyboard) {
@@ -83,7 +87,8 @@ struct SettingsView: View {
     }
 }
 
-/// A number field that saves while typing and shows a red border when the value is rejected.
+/// A number field that saves when editing ends (focus leaves or Done is tapped).
+/// An empty or invalid entry shows a red border and is not saved; the saved value comes back on the next edit.
 private struct ValidatedField: View {
     let title: String
     var prefix: String = ""
@@ -95,6 +100,7 @@ private struct ValidatedField: View {
 
     @State private var text = ""
     @State private var invalid = false
+    @FocusState private var focused: Bool
 
     var body: some View {
         HStack {
@@ -105,7 +111,7 @@ private struct ValidatedField: View {
                     onLockedTap()
                 } label: {
                     HStack(spacing: 4) {
-                        Text(display(initial)).foregroundStyle(.secondary)
+                        Text(prefix + plain(initial) + suffix).foregroundStyle(.secondary)
                         Image(systemName: "lock.fill").foregroundStyle(.secondary)
                     }
                 }
@@ -114,22 +120,37 @@ private struct ValidatedField: View {
             } else {
                 if !prefix.isEmpty { Text(prefix).foregroundStyle(.secondary) }
                 TextField("0", text: $text)
+                    .focused($focused)
                     .keyboardType(.decimalPad)
                     .multilineTextAlignment(.trailing)
                     .frame(maxWidth: 90)
                     .padding(4)
                     .overlay(RoundedRectangle(cornerRadius: 6).stroke(invalid ? Color.red : .clear, lineWidth: 1.5))
                     .onChange(of: text) { _, newValue in
-                        guard let value = DecimalParser.parse(newValue) else {
-                            invalid = !newValue.isEmpty
-                            return
-                        }
-                        invalid = !commit(value)
+                        // Feedback only while typing; nothing is saved yet.
+                        invalid = DecimalParser.parse(newValue) == nil
                     }
+                    .onChange(of: focused) { _, isFocused in
+                        if isFocused {
+                            if invalid { text = plain(initial); invalid = false }
+                        } else {
+                            finishEditing()
+                        }
+                    }
+                    .onSubmit(finishEditing)
                 if !suffix.isEmpty { Text(suffix).foregroundStyle(.secondary) }
             }
         }
         .onAppear { text = plain(initial) }
+    }
+
+    private func finishEditing() {
+        guard DecimalParser.parse(text) != nil else { invalid = true; return }
+        if let value = DecimalParser.editedValue(text, from: initial) {
+            invalid = !commit(value)
+        } else {
+            invalid = false
+        }
     }
 
     /// Dollar amounts always show cents ("0.40"); percentages show only the digits they need ("13.6").
@@ -139,6 +160,4 @@ private struct ValidatedField: View {
         }
         return NSDecimalNumber(decimal: MoneyFormat.rounded(value, scale: 3)).stringValue
     }
-
-    private func display(_ value: Decimal) -> String { prefix + plain(value) + suffix }
 }

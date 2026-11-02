@@ -21,6 +21,15 @@ public enum DecimalParser {
     }
 }
 
+extension DecimalParser {
+    /// The value to save when a settings field is committed, or nil to keep the saved value
+    /// (field empty, not a number, or unchanged — so opening a screen never writes overrides).
+    public static func editedValue(_ text: String, from current: Decimal) -> Decimal? {
+        guard let value = parse(text), value != current else { return nil }
+        return value
+    }
+}
+
 /// Turns the quantity field into a whole number of at least 1.
 public enum QuantityParser {
     public static func parse(_ text: String) -> Int {
