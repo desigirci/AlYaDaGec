@@ -61,4 +61,15 @@ final class ProStoreTests: XCTestCase {
         await fresh.restore()
         XCTAssertTrue(fresh.isPro)
     }
+
+    func test_noProducts_setsLoadFailed_andRetryClearsIt() async throws {
+        let missing = ProStore(listenForTransactions: false, productIDs: ["does.not.exist"])
+        await missing.loadProducts()
+        XCTAssertTrue(missing.products.isEmpty)
+        XCTAssertTrue(missing.loadFailed)
+
+        let store = ProStore(listenForTransactions: false)
+        await store.loadProducts()
+        XCTAssertFalse(store.loadFailed)
+    }
 }

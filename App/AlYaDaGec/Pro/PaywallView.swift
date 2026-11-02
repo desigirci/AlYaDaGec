@@ -30,6 +30,14 @@ struct PaywallView: View {
                     if store.isPro {
                         Label("You're Pro. Thank you!", systemImage: "checkmark.circle.fill")
                             .font(.headline).foregroundStyle(.green)
+                    } else if store.products.isEmpty && store.loadFailed {
+                        VStack(spacing: 8) {
+                            Text("Prices couldn't load. Check your internet connection and try again.")
+                                .multilineTextAlignment(.center)
+                                .foregroundStyle(.secondary)
+                            Button("Try again") { Task { await store.loadProducts() } }
+                                .buttonStyle(.bordered)
+                        }
                     } else if store.products.isEmpty {
                         ProgressView("Loading prices…")
                     } else {

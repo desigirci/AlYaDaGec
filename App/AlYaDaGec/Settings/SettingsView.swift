@@ -132,9 +132,12 @@ private struct ValidatedField: View {
         .onAppear { text = plain(initial) }
     }
 
+    /// Dollar amounts always show cents ("0.40"); percentages show only the digits they need ("13.6").
     private func plain(_ value: Decimal) -> String {
-        let r = MoneyFormat.rounded(value, scale: 3)
-        return NSDecimalNumber(decimal: r).stringValue
+        if prefix == "$" {
+            return MoneyFormat.currency(value).replacingOccurrences(of: "$", with: "")
+        }
+        return NSDecimalNumber(decimal: MoneyFormat.rounded(value, scale: 3)).stringValue
     }
 
     private func display(_ value: Decimal) -> String { prefix + plain(value) + suffix }

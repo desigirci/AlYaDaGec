@@ -10,14 +10,18 @@ enum PurchaseOutcome: Equatable {
 @MainActor
 @Observable
 final class ProStore {
-    static let productIDs = ["pro.monthly", "pro.yearly"]
+    nonisolated static let productIDs = ["pro.monthly", "pro.yearly"]
 
     private(set) var products: [Product] = []
     private(set) var isPro = false
+    /// True after a load that returned no products (offline, or the App Store is unavailable).
+    private(set) var loadFailed = false
 
+    @ObservationIgnored private let ids: [String]
     @ObservationIgnored private var updatesTask: Task<Void, Never>?
 
-    init(listenForTransactions: Bool = true) {
+    init(listenForTransactions: Bool = true, productIDs: [String] = ProStore.productIDs) {
+        self.ids = productIDs
         guard listenForTransactions else { return }
         updatesTask = Task { [weak self] in
             for await update in Transaction.updates {
@@ -30,12 +34,14 @@ final class ProStore {
     deinit { updatesTask?.cancel() }
 
     func loadProducts() async {
+        loadFailed = false
         do {
-            let loaded = try await Product.products(for: Self.productIDs)
+            let loaded = try await Product.products(for: ids)
             products = loaded.sorted { $0.price < $1.price }
         } catch {
             products = []
         }
+        loadFailed = products.isEmpty
     }
 
     func purchase(_ product: Product) async -> PurchaseOutcome {
