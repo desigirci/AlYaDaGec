@@ -34,7 +34,8 @@ struct RootView: View {
             .tabItem { Label("Saved", systemImage: "list.bullet") }
 
             NavigationStack {
-                Text("Settings").navigationTitle("Settings")
+                SettingsView(model: settings, isPro: isPro, onNeedPro: { showPaywall = true })
+                    .navigationTitle("Settings")
             }
             .tabItem { Label("Settings", systemImage: "gearshape") }
         }
