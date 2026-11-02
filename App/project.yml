@@ -18,6 +18,8 @@ targets:
     platform: iOS
     sources:
       - path: AlYaDaGec
+      - path: StoreKit/Products.storekit
+        buildPhase: none
     dependencies:
       - package: AlYaDaGecCore
     info:
@@ -40,6 +42,8 @@ targets:
     platform: iOS
     sources:
       - path: AlYaDaGecTests
+      - path: StoreKit/Products.storekit
+        buildPhase: resources
     dependencies:
       - target: AlYaDaGec
       - package: AlYaDaGecCore
@@ -52,6 +56,8 @@ schemes:
       targets:
         AlYaDaGec: all
         AlYaDaGecTests: [test]
+    run:
+      storeKitConfiguration: StoreKit/Products.storekit
     test:
       targets:
         - AlYaDaGecTests

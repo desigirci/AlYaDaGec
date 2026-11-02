@@ -6,7 +6,8 @@ struct RootView: View {
     @Environment(\.modelContext) private var context
     @State private var settings: SettingsModel
     @State private var calculator: CalculateViewModel
-    @State private var isPro = false
+    @State private var pro = ProStore()
+    private var isPro: Bool { pro.isPro }
     @State private var showScanner = false
     @State private var showPaywall = false
     @State private var toast: String?
@@ -43,7 +44,11 @@ struct RootView: View {
             ScannerSheet { calculator.barcode = $0 }
         }
         .sheet(isPresented: $showPaywall) {
-            Text("Buy or Pass Pro").font(.title)
+            PaywallView(store: pro)
+        }
+        .task {
+            await pro.refreshEntitlements()
+            await pro.loadProducts()
         }
         .overlay(alignment: .top) {
             if let toast {
