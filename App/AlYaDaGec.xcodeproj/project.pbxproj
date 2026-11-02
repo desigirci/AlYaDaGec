@@ -1,0 +1,710 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E08A0698F6FFC649A4642D5 /* ProStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D257D3899AED8DB4F227DF4 /* ProStoreTests.swift */; };
+		0EC486BB877B39C072CA428E /* SettingsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F7EBCDDC852F01DDAA77A6 /* SettingsModel.swift */; };
+		139CF60187FB840DCBBB4190 /* SavedItemTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 401EA20C69714FC44137BF38 /* SavedItemTests.swift */; };
+		1A76674882CAAB4846F0D8EB /* CalculateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A270227A0F90D80770EAA6 /* CalculateView.swift */; };
+		253F64A65B8FF1478B02BCE6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E59A259ADF1AED6E2CD1A177 /* Assets.xcassets */; };
+		3A0001BFE97253EBA1F42656 /* SaveActionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8101890B1534DC662C2DDEFC /* SaveActionTests.swift */; };
+		4E694A1D98B7BAF410ED8B3B /* KeyboardHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9839CF68C1281341FE92E1B /* KeyboardHelpers.swift */; };
+		6F9424B76092F42B148B94B8 /* PrivacyManifestTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BAD4456C984DA5725738621 /* PrivacyManifestTests.swift */; };
+		74411178264C37FC710EC9FB /* AlYaDaGecApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAFC197C31700A8EEEF4D3FC /* AlYaDaGecApp.swift */; };
+		7D821E1D90EE6D9FFA5B8F84 /* ResultCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF595B7557227C98D508EDA9 /* ResultCard.swift */; };
+		7E5E71D41C00DB0B4D38DF04 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5446D76441480CA4EEEBDE9 /* SettingsView.swift */; };
+		96D6CACD1EA5979C8D6E4894 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4DF9A8CD7AD0858208F6DA5 /* RootView.swift */; };
+		9800E780B5ECAB31C6AE2B69 /* SavedDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F783F8108EBD2E4601FC332 /* SavedDetailView.swift */; };
+		A6E09AED2FC53063C60F4D75 /* SaveAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D402D903080D462742040C7 /* SaveAction.swift */; };
+		ABA12C60DA5849D48CAC6C9B /* AlYaDaGecCore in Frameworks */ = {isa = PBXBuildFile; productRef = C604BFCF1BB1ACADF450DFCF /* AlYaDaGecCore */; };
+		B2842DE0F8AA385FF14B7508 /* AlYaDaGecCore in Frameworks */ = {isa = PBXBuildFile; productRef = D2C79CE628175BB942628028 /* AlYaDaGecCore */; };
+		B45D5C4108F8DF3F0C377B6D /* ProStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 698B2B64FB1F17BC0C040081 /* ProStore.swift */; };
+		B8EF70FA434F66C190284E9F /* SavedListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28325A64ADDB2999A973130 /* SavedListView.swift */; };
+		C1B4FBAB8AADBEAC497B69F0 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DE1748948C6E95C6A57B55B /* PaywallView.swift */; };
+		C1D377637D5C99533E371E8C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 735A7AEB8D4709CB9232230F /* PrivacyInfo.xcprivacy */; };
+		C48B8114B94CC51CF60A48B4 /* SettingsModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CABDC9C6081D6461D6FE178 /* SettingsModelTests.swift */; };
+		C5C475C1E0F6BC9941369650 /* CalculateViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DFDA47340EFBB86E4A6BFE8 /* CalculateViewModelTests.swift */; };
+		CAD6CFB49B1EEFEE1A5D0A44 /* CSVFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A98E743F7F46233EED75AA4 /* CSVFile.swift */; };
+		DD346C163DB5B7DF67C31CDD /* SavedItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47AAEE7AEEE6E7B1704D83C0 /* SavedItem.swift */; };
+		DF55E452363FE56764B2BF71 /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 9E83105BE486DA069F4ECE8A /* Products.storekit */; };
+		F22F4D4C3A8182038B5B77F7 /* CalculateViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6363A01C699B2AFB435B415 /* CalculateViewModel.swift */; };
+		FAA3CFD2F4612592B3130E41 /* BarcodeScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B2BC09399B34EF0028FA8DB /* BarcodeScannerView.swift */; };
+		FD5897E40E7FD28A3FD300C1 /* ScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514A29CC25FAF8CB861F079B /* ScreenshotTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2233463032CCA0FA89FF925F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9BC5E5C7763D265562DD99B9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 027C56677A4DA7D21CF76E4D;
+			remoteInfo = AlYaDaGec;
+		};
+		E69E5BEF4504EF22A9FC06EB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9BC5E5C7763D265562DD99B9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 027C56677A4DA7D21CF76E4D;
+			remoteInfo = AlYaDaGec;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		028700010F7CB138B3192368 /* AlYaDaGec.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AlYaDaGec.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CABDC9C6081D6461D6FE178 /* SettingsModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsModelTests.swift; sourceTree = "<group>"; };
+		25A32A1767998856E9A70515 /* AlYaDaGecUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AlYaDaGecUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		401EA20C69714FC44137BF38 /* SavedItemTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedItemTests.swift; sourceTree = "<group>"; };
+		47AAEE7AEEE6E7B1704D83C0 /* SavedItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedItem.swift; sourceTree = "<group>"; };
+		4DE1748948C6E95C6A57B55B /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		514A29CC25FAF8CB861F079B /* ScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTests.swift; sourceTree = "<group>"; };
+		5DFDA47340EFBB86E4A6BFE8 /* CalculateViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculateViewModelTests.swift; sourceTree = "<group>"; };
+		698B2B64FB1F17BC0C040081 /* ProStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProStore.swift; sourceTree = "<group>"; };
+		6C5FB6D910B7DC8D73F642DF /* AlYaDaGecTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AlYaDaGecTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6FA23C08DA0E44B5E66B22C2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		735A7AEB8D4709CB9232230F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		79F7EBCDDC852F01DDAA77A6 /* SettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsModel.swift; sourceTree = "<group>"; };
+		7A98E743F7F46233EED75AA4 /* CSVFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVFile.swift; sourceTree = "<group>"; };
+		7BAD4456C984DA5725738621 /* PrivacyManifestTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyManifestTests.swift; sourceTree = "<group>"; };
+		8101890B1534DC662C2DDEFC /* SaveActionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveActionTests.swift; sourceTree = "<group>"; };
+		8D402D903080D462742040C7 /* SaveAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveAction.swift; sourceTree = "<group>"; };
+		9B2BC09399B34EF0028FA8DB /* BarcodeScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeScannerView.swift; sourceTree = "<group>"; };
+		9D257D3899AED8DB4F227DF4 /* ProStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProStoreTests.swift; sourceTree = "<group>"; };
+		9E83105BE486DA069F4ECE8A /* Products.storekit */ = {isa = PBXFileReference; path = Products.storekit; sourceTree = "<group>"; };
+		9F783F8108EBD2E4601FC332 /* SavedDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedDetailView.swift; sourceTree = "<group>"; };
+		A5446D76441480CA4EEEBDE9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BAFC197C31700A8EEEF4D3FC /* AlYaDaGecApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlYaDaGecApp.swift; sourceTree = "<group>"; };
+		C9A270227A0F90D80770EAA6 /* CalculateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculateView.swift; sourceTree = "<group>"; };
+		D4DF9A8CD7AD0858208F6DA5 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		DF595B7557227C98D508EDA9 /* ResultCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultCard.swift; sourceTree = "<group>"; };
+		E28325A64ADDB2999A973130 /* SavedListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedListView.swift; sourceTree = "<group>"; };
+		E59A259ADF1AED6E2CD1A177 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E6363A01C699B2AFB435B415 /* CalculateViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculateViewModel.swift; sourceTree = "<group>"; };
+		E9839CF68C1281341FE92E1B /* KeyboardHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardHelpers.swift; sourceTree = "<group>"; };
+		F29616B953E231AA1D830422 /* Core */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Core; path = ../Core; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		021BEBB9ED36274C7495FD9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABA12C60DA5849D48CAC6C9B /* AlYaDaGecCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90D026182BA84A70DC9DF686 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2842DE0F8AA385FF14B7508 /* AlYaDaGecCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0BEE39F76DC43B11107BDE15 /* AlYaDaGecTests */ = {
+			isa = PBXGroup;
+			children = (
+				5DFDA47340EFBB86E4A6BFE8 /* CalculateViewModelTests.swift */,
+				7BAD4456C984DA5725738621 /* PrivacyManifestTests.swift */,
+				9D257D3899AED8DB4F227DF4 /* ProStoreTests.swift */,
+				8101890B1534DC662C2DDEFC /* SaveActionTests.swift */,
+				401EA20C69714FC44137BF38 /* SavedItemTests.swift */,
+				1CABDC9C6081D6461D6FE178 /* SettingsModelTests.swift */,
+			);
+			path = AlYaDaGecTests;
+			sourceTree = "<group>";
+		};
+		0F15913B63AAB6AEA183E909 = {
+			isa = PBXGroup;
+			children = (
+				43BCB7DBAB2C95815988992C /* AlYaDaGec */,
+				0BEE39F76DC43B11107BDE15 /* AlYaDaGecTests */,
+				611FF60BBD407C2F481ECF26 /* AlYaDaGecUITests */,
+				CFB9A9028D9C4AF7F198BF8B /* Packages */,
+				8C3F88B06F7A9908F91B6C4C /* StoreKit */,
+				B4DD94A88C74D4F08BACDEFE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		31A91825AE6E09DB30799EC8 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				79F7EBCDDC852F01DDAA77A6 /* SettingsModel.swift */,
+				A5446D76441480CA4EEEBDE9 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		43BCB7DBAB2C95815988992C /* AlYaDaGec */ = {
+			isa = PBXGroup;
+			children = (
+				BAFC197C31700A8EEEF4D3FC /* AlYaDaGecApp.swift */,
+				E59A259ADF1AED6E2CD1A177 /* Assets.xcassets */,
+				6FA23C08DA0E44B5E66B22C2 /* Info.plist */,
+				E9839CF68C1281341FE92E1B /* KeyboardHelpers.swift */,
+				735A7AEB8D4709CB9232230F /* PrivacyInfo.xcprivacy */,
+				D4DF9A8CD7AD0858208F6DA5 /* RootView.swift */,
+				B75186AE89C92E2889A77B4E /* Calculate */,
+				CAAD0A2BA5B0F4CB3D5287CD /* Models */,
+				69102A56E77F557E8E45236E /* Pro */,
+				91E16CEBDBEEEF8AEFE49576 /* Saved */,
+				B34CC6112FE7913C9B88DDF9 /* Scanner */,
+				31A91825AE6E09DB30799EC8 /* Settings */,
+			);
+			path = AlYaDaGec;
+			sourceTree = "<group>";
+		};
+		611FF60BBD407C2F481ECF26 /* AlYaDaGecUITests */ = {
+			isa = PBXGroup;
+			children = (
+				514A29CC25FAF8CB861F079B /* ScreenshotTests.swift */,
+			);
+			path = AlYaDaGecUITests;
+			sourceTree = "<group>";
+		};
+		69102A56E77F557E8E45236E /* Pro */ = {
+			isa = PBXGroup;
+			children = (
+				4DE1748948C6E95C6A57B55B /* PaywallView.swift */,
+				698B2B64FB1F17BC0C040081 /* ProStore.swift */,
+			);
+			path = Pro;
+			sourceTree = "<group>";
+		};
+		8C3F88B06F7A9908F91B6C4C /* StoreKit */ = {
+			isa = PBXGroup;
+			children = (
+				9E83105BE486DA069F4ECE8A /* Products.storekit */,
+			);
+			path = StoreKit;
+			sourceTree = "<group>";
+		};
+		91E16CEBDBEEEF8AEFE49576 /* Saved */ = {
+			isa = PBXGroup;
+			children = (
+				7A98E743F7F46233EED75AA4 /* CSVFile.swift */,
+				8D402D903080D462742040C7 /* SaveAction.swift */,
+				9F783F8108EBD2E4601FC332 /* SavedDetailView.swift */,
+				E28325A64ADDB2999A973130 /* SavedListView.swift */,
+			);
+			path = Saved;
+			sourceTree = "<group>";
+		};
+		B34CC6112FE7913C9B88DDF9 /* Scanner */ = {
+			isa = PBXGroup;
+			children = (
+				9B2BC09399B34EF0028FA8DB /* BarcodeScannerView.swift */,
+			);
+			path = Scanner;
+			sourceTree = "<group>";
+		};
+		B4DD94A88C74D4F08BACDEFE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				028700010F7CB138B3192368 /* AlYaDaGec.app */,
+				6C5FB6D910B7DC8D73F642DF /* AlYaDaGecTests.xctest */,
+				25A32A1767998856E9A70515 /* AlYaDaGecUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B75186AE89C92E2889A77B4E /* Calculate */ = {
+			isa = PBXGroup;
+			children = (
+				C9A270227A0F90D80770EAA6 /* CalculateView.swift */,
+				E6363A01C699B2AFB435B415 /* CalculateViewModel.swift */,
+				DF595B7557227C98D508EDA9 /* ResultCard.swift */,
+			);
+			path = Calculate;
+			sourceTree = "<group>";
+		};
+		CAAD0A2BA5B0F4CB3D5287CD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				47AAEE7AEEE6E7B1704D83C0 /* SavedItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CFB9A9028D9C4AF7F198BF8B /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				F29616B953E231AA1D830422 /* Core */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		027C56677A4DA7D21CF76E4D /* AlYaDaGec */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8B8BB3BDD5D83A00D213F570 /* Build configuration list for PBXNativeTarget "AlYaDaGec" */;
+			buildPhases = (
+				C6C8F948285923A3AD90A003 /* Sources */,
+				24502669D64E1A1F70388AF5 /* Resources */,
+				90D026182BA84A70DC9DF686 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AlYaDaGec;
+			packageProductDependencies = (
+				D2C79CE628175BB942628028 /* AlYaDaGecCore */,
+			);
+			productName = AlYaDaGec;
+			productReference = 028700010F7CB138B3192368 /* AlYaDaGec.app */;
+			productType = "com.apple.product-type.application";
+		};
+		36AA1275021C81D58222236B /* AlYaDaGecTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDC77300F0AB41CBAA50E5DB /* Build configuration list for PBXNativeTarget "AlYaDaGecTests" */;
+			buildPhases = (
+				7813C530B3C8C15FECB44905 /* Sources */,
+				DE3B0D2FDAD3FA712A85B00E /* Resources */,
+				021BEBB9ED36274C7495FD9A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				25433D08DB6FE0DA3603278D /* PBXTargetDependency */,
+			);
+			name = AlYaDaGecTests;
+			packageProductDependencies = (
+				C604BFCF1BB1ACADF450DFCF /* AlYaDaGecCore */,
+			);
+			productName = AlYaDaGecTests;
+			productReference = 6C5FB6D910B7DC8D73F642DF /* AlYaDaGecTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		554CEC5A4E309EC4D3092D1D /* AlYaDaGecUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 86BEF8965363F183600C57CD /* Build configuration list for PBXNativeTarget "AlYaDaGecUITests" */;
+			buildPhases = (
+				F240A3B900FBC4A0144BF6B2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				92C2A77ACE4822AE698B6CAC /* PBXTargetDependency */,
+			);
+			name = AlYaDaGecUITests;
+			packageProductDependencies = (
+			);
+			productName = AlYaDaGecUITests;
+			productReference = 25A32A1767998856E9A70515 /* AlYaDaGecUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9BC5E5C7763D265562DD99B9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					554CEC5A4E309EC4D3092D1D = {
+						TestTargetID = 027C56677A4DA7D21CF76E4D;
+					};
+				};
+			};
+			buildConfigurationList = 43C08FD683020CA929C8EC6C /* Build configuration list for PBXProject "AlYaDaGec" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0F15913B63AAB6AEA183E909;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5535C7101544C29EF3E4EE5B /* XCLocalSwiftPackageReference "../Core" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B4DD94A88C74D4F08BACDEFE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				027C56677A4DA7D21CF76E4D /* AlYaDaGec */,
+				36AA1275021C81D58222236B /* AlYaDaGecTests */,
+				554CEC5A4E309EC4D3092D1D /* AlYaDaGecUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		24502669D64E1A1F70388AF5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				253F64A65B8FF1478B02BCE6 /* Assets.xcassets in Resources */,
+				C1D377637D5C99533E371E8C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE3B0D2FDAD3FA712A85B00E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF55E452363FE56764B2BF71 /* Products.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7813C530B3C8C15FECB44905 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5C475C1E0F6BC9941369650 /* CalculateViewModelTests.swift in Sources */,
+				6F9424B76092F42B148B94B8 /* PrivacyManifestTests.swift in Sources */,
+				0E08A0698F6FFC649A4642D5 /* ProStoreTests.swift in Sources */,
+				3A0001BFE97253EBA1F42656 /* SaveActionTests.swift in Sources */,
+				139CF60187FB840DCBBB4190 /* SavedItemTests.swift in Sources */,
+				C48B8114B94CC51CF60A48B4 /* SettingsModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6C8F948285923A3AD90A003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74411178264C37FC710EC9FB /* AlYaDaGecApp.swift in Sources */,
+				FAA3CFD2F4612592B3130E41 /* BarcodeScannerView.swift in Sources */,
+				CAD6CFB49B1EEFEE1A5D0A44 /* CSVFile.swift in Sources */,
+				1A76674882CAAB4846F0D8EB /* CalculateView.swift in Sources */,
+				F22F4D4C3A8182038B5B77F7 /* CalculateViewModel.swift in Sources */,
+				4E694A1D98B7BAF410ED8B3B /* KeyboardHelpers.swift in Sources */,
+				C1B4FBAB8AADBEAC497B69F0 /* PaywallView.swift in Sources */,
+				B45D5C4108F8DF3F0C377B6D /* ProStore.swift in Sources */,
+				7D821E1D90EE6D9FFA5B8F84 /* ResultCard.swift in Sources */,
+				96D6CACD1EA5979C8D6E4894 /* RootView.swift in Sources */,
+				A6E09AED2FC53063C60F4D75 /* SaveAction.swift in Sources */,
+				9800E780B5ECAB31C6AE2B69 /* SavedDetailView.swift in Sources */,
+				DD346C163DB5B7DF67C31CDD /* SavedItem.swift in Sources */,
+				B8EF70FA434F66C190284E9F /* SavedListView.swift in Sources */,
+				0EC486BB877B39C072CA428E /* SettingsModel.swift in Sources */,
+				7E5E71D41C00DB0B4D38DF04 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F240A3B900FBC4A0144BF6B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD5897E40E7FD28A3FD300C1 /* ScreenshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		25433D08DB6FE0DA3603278D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 027C56677A4DA7D21CF76E4D /* AlYaDaGec */;
+			targetProxy = E69E5BEF4504EF22A9FC06EB /* PBXContainerItemProxy */;
+		};
+		92C2A77ACE4822AE698B6CAC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 027C56677A4DA7D21CF76E4D /* AlYaDaGec */;
+			targetProxy = 2233463032CCA0FA89FF925F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1B467C57D55B4C7E4235B8F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.alyadagec.AlYaDaGecTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AlYaDaGec.app/AlYaDaGec";
+			};
+			name = Debug;
+		};
+		2C85106AA41E1F36B3345E70 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AlYaDaGec/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.alyadagec.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		38C528CF0BA5A1F131DBCF0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AlYaDaGec/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.alyadagec.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		47BE25DD5E7A7BD3FAAA2463 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.alyadagec.AlYaDaGecUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AlYaDaGec;
+			};
+			name = Release;
+		};
+		99845D1D527F7AB81A565BA0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		ABD4C3D3CF832075B77B890B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.alyadagec.AlYaDaGecTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AlYaDaGec.app/AlYaDaGec";
+			};
+			name = Release;
+		};
+		D6EB0EFBF8B890AB53AF914D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.alyadagec.AlYaDaGecUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AlYaDaGec;
+			};
+			name = Debug;
+		};
+		F0C7BC25EB982A2D72227C95 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		43C08FD683020CA929C8EC6C /* Build configuration list for PBXProject "AlYaDaGec" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99845D1D527F7AB81A565BA0 /* Debug */,
+				F0C7BC25EB982A2D72227C95 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		86BEF8965363F183600C57CD /* Build configuration list for PBXNativeTarget "AlYaDaGecUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D6EB0EFBF8B890AB53AF914D /* Debug */,
+				47BE25DD5E7A7BD3FAAA2463 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8B8BB3BDD5D83A00D213F570 /* Build configuration list for PBXNativeTarget "AlYaDaGec" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2C85106AA41E1F36B3345E70 /* Debug */,
+				38C528CF0BA5A1F131DBCF0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DDC77300F0AB41CBAA50E5DB /* Build configuration list for PBXNativeTarget "AlYaDaGecTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B467C57D55B4C7E4235B8F8 /* Debug */,
+				ABD4C3D3CF832075B77B890B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		5535C7101544C29EF3E4EE5B /* XCLocalSwiftPackageReference "../Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../Core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C604BFCF1BB1ACADF450DFCF /* AlYaDaGecCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AlYaDaGecCore;
+		};
+		D2C79CE628175BB942628028 /* AlYaDaGecCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AlYaDaGecCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9BC5E5C7763D265562DD99B9 /* Project object */;
+}
