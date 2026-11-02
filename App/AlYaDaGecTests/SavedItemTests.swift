@@ -13,11 +13,11 @@ final class SavedItemTests: XCTestCase {
                                        configurations: ModelConfiguration(isStoredInMemoryOnly: true))
     }
 
-    private func referenceResult(settings: FeeSettings = referenceSettings()) -> CalculationResult {
+    private func referenceResult(settings: FeeSettings) -> CalculationResult {
         ProfitCalculator.calculate(settings.makeInput(buy: 20, sell: 50, shipping: nil, quantity: 6, platform: .amazonCA))!
     }
 
-    private static func referenceSettings() -> FeeSettings {
+    nonisolated private static func referenceSettings() -> FeeSettings {
         var s = FeeSettings.defaults
         try! s.setFee(PlatformFee(commissionRate: Decimal(string: "0.15")!, fixedFee: 6), for: .amazonCA, isPro: true)
         try! s.setThresholds(minROI: Decimal(string: "0.30")!, minProfit: 10)

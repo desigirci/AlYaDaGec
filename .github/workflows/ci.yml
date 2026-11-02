@@ -47,11 +47,13 @@ jobs:
         if: steps.has.outputs.app == '1'
         working-directory: App
         run: |
-          set -o pipefail
+          set +e
           xcodebuild test -project AlYaDaGec.xcodeproj -scheme AlYaDaGec \
             -destination "platform=iOS Simulator,name=${{ steps.sim.outputs.name }}" \
-            -resultBundlePath ../AppTests.xcresult CODE_SIGNING_ALLOWED=NO 2>&1 | tee ../app-test.log | grep -E "error:|warning: |Test Case|Executed|\*\* TEST" || true
-          exit ${PIPESTATUS[0]}
+            -resultBundlePath ../AppTests.xcresult CODE_SIGNING_ALLOWED=NO > ../app-test.log 2>&1
+          STATUS=$?
+          grep -E "error:|Test Case .*(passed|failed)|Executed|\*\* TEST" ../app-test.log
+          exit $STATUS
       - uses: actions/upload-artifact@v4
         if: always() && steps.has.outputs.app == '1'
         with:
