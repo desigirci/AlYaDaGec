@@ -33,7 +33,7 @@ BUY OR PASS PRO
 Pro is an auto-renewing subscription, monthly or yearly. Payment is charged to your Apple ID at confirmation. It renews automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel in your App Store account settings.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Privacy Policy: (privacy page URL)
+Privacy Policy: https://claude.ai/artifact/C85axi8Y3LHG3k54ZAMka7
 
 **Keywords (≤100, no spaces after commas):**
 reseller,flip,arbitrage,retail,sourcing,fba,ebay,kijiji,profit,roi,margin,hst,gst,scanner,deal

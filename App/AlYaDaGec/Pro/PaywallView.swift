@@ -9,7 +9,7 @@ struct PaywallView: View {
     @State private var errorMessage: String?
 
     static let termsURL = URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!
-    static let privacyURL = URL(string: "https://desigirci.github.io/AlYaDaGec/privacy-policy.html")!
+    static let privacyURL = URL(string: "https://claude.ai/artifact/C85axi8Y3LHG3k54ZAMka7")!
 
     var body: some View {
         NavigationStack {

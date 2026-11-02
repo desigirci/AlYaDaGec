@@ -45,6 +45,13 @@ struct SettingsView: View {
         }
         // Rebuild fields after a reset so they show the defaults again.
         .id(model.settings.fees.count)
+        .scrollDismissesKeyboard(.interactively)
+        .toolbar {
+            ToolbarItemGroup(placement: .keyboard) {
+                Spacer()
+                Button("Done") { hideKeyboard() }
+            }
+        }
     }
 
     @ViewBuilder

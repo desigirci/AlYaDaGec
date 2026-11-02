@@ -63,6 +63,13 @@ struct CalculateView: View {
             }
         }
         .scrollDismissesKeyboard(.interactively)
+        .toolbar {
+            ToolbarItemGroup(placement: .keyboard) {
+                Spacer()
+                Button("Done") { hideKeyboard() }
+                    .accessibilityIdentifier("keyboardDone")
+            }
+        }
     }
 
     private func moneyField(_ title: String, text: Binding<String>, id: String) -> some View {

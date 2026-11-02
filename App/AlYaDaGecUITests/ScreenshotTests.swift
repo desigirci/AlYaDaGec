@@ -39,8 +39,8 @@ final class ScreenshotTests: XCTestCase {
 
     private func dismissKeyboard() {
         if app.keyboards.firstMatch.exists {
-            app.navigationBars.firstMatch.tap()
-            _ = app.keyboards.firstMatch.waitForNonExistence(timeout: 3)
+            app.buttons["Done"].firstMatch.tap()
+            XCTAssertTrue(app.keyboards.firstMatch.waitForNonExistence(timeout: 3), "Done should hide the keyboard")
         }
     }
 
@@ -62,6 +62,7 @@ final class ScreenshotTests: XCTestCase {
         type("sellField", "69.99")
         type("quantityField", "4")
         dismissKeyboard()
+        app.swipeDown()
         XCTAssertTrue(waitFor("BUY"))
         snap("01-buy")
 
@@ -75,6 +76,7 @@ final class ScreenshotTests: XCTestCase {
         type("buyField", "18.97")
         type("sellField", "29.99")
         dismissKeyboard()
+        app.swipeDown()
         XCTAssertTrue(waitFor("PASS"))
         snap("02-pass")
         dismissKeyboard()
