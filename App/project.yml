@@ -35,6 +35,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.alyadagec.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         TARGETED_DEVICE_FAMILY: "1"
         GENERATE_INFOPLIST_FILE: NO
   AlYaDaGecTests:
@@ -50,6 +51,17 @@ targets:
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
+  AlYaDaGecUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: AlYaDaGecUITests
+    dependencies:
+      - target: AlYaDaGec
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: AlYaDaGec
 schemes:
   AlYaDaGec:
     build:
@@ -62,3 +74,13 @@ schemes:
       targets:
         - AlYaDaGecTests
       gatherCoverageData: false
+  Screenshots:
+    build:
+      targets:
+        AlYaDaGec: all
+        AlYaDaGecUITests: [test]
+    test:
+      targets:
+        - AlYaDaGecUITests
+    run:
+      storeKitConfiguration: StoreKit/Products.storekit

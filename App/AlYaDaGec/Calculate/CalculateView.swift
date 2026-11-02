@@ -26,16 +26,18 @@ struct CalculateView: View {
                     }
                 }
                 TextField("Name (optional)", text: $vm.name)
+                    .accessibilityIdentifier("nameField")
             }
 
             Section("Prices (CAD)") {
-                moneyField("Buy price", text: $vm.buyText)
-                moneyField("Expected sell price", text: $vm.sellText)
-                moneyField("Shipping cost", text: $vm.shippingText)
+                moneyField("Buy price", text: $vm.buyText, id: "buyField")
+                moneyField("Expected sell price", text: $vm.sellText, id: "sellField")
+                moneyField("Shipping cost", text: $vm.shippingText, id: "shippingField")
                 HStack {
                     Text("Quantity")
                     TextField("1", text: $vm.quantityText)
                         .keyboardType(.numberPad)
+                        .accessibilityIdentifier("quantityField")
                         .multilineTextAlignment(.trailing)
                 }
             }
@@ -54,6 +56,7 @@ struct CalculateView: View {
                     Label("Save item", systemImage: "tray.and.arrow.down")
                         .frame(maxWidth: .infinity)
                 }
+                .accessibilityIdentifier("saveButton")
                 .disabled(vm.result == nil)
                 Button("Clear", role: .destructive) { vm.reset() }
                     .frame(maxWidth: .infinity)
@@ -62,12 +65,13 @@ struct CalculateView: View {
         .scrollDismissesKeyboard(.interactively)
     }
 
-    private func moneyField(_ title: String, text: Binding<String>) -> some View {
+    private func moneyField(_ title: String, text: Binding<String>, id: String) -> some View {
         HStack {
             Text(title)
             TextField("$0.00", text: text)
                 .keyboardType(.decimalPad)
                 .multilineTextAlignment(.trailing)
+                .accessibilityIdentifier(id)
         }
     }
 }

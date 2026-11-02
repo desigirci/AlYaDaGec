@@ -61,3 +61,41 @@ jobs:
           path: |
             app-test.log
             App/AlYaDaGec.xcodeproj
+
+  screenshots:
+    name: App Store screenshots
+    runs-on: macos-15
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[screenshots]')
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate project
+        working-directory: App
+        run: xcodegen generate
+      - name: Boot iPhone 16 Pro Max (6.9")
+        id: sim
+        run: |
+          UDID=$(xcrun simctl list devices available | grep -E '^\s+iPhone 16 Pro Max \(' | head -1 | grep -oE '[0-9A-F-]{36}')
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
+      - name: Run screenshot UI test
+        working-directory: App
+        run: |
+          set +e
+          mkdir -p ../screenshots
+          TEST_RUNNER_SCREENSHOT_DIR="$GITHUB_WORKSPACE/screenshots" xcodebuild test -project AlYaDaGec.xcodeproj -scheme Screenshots \
+            -destination "id=${{ steps.sim.outputs.udid }}" CODE_SIGNING_ALLOWED=NO > ../ui-test.log 2>&1
+          STATUS=$?
+          grep -E "error:|Test Case .*(passed|failed)|\*\* TEST" ../ui-test.log
+          ls -la ../screenshots
+          exit $STATUS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: |
+            screenshots
+            ui-test.log
