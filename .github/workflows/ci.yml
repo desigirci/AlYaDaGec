@@ -27,6 +27,8 @@ jobs:
   app:
     name: App (xcodebuild test)
     runs-on: macos-15
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - name: Check app exists
@@ -39,6 +41,16 @@ jobs:
         if: steps.has.outputs.app == '1'
         working-directory: App
         run: xcodegen generate
+      - name: Publish generated Xcode project to the 'xcodeproj' branch
+        if: steps.has.outputs.app == '1' && contains(github.event.head_commit.message, '[xcodeproj]')
+        run: |
+          mkdir -p /tmp/proj/App && cp -R App/AlYaDaGec.xcodeproj /tmp/proj/App/
+          cd /tmp/proj
+          git init -q -b xcodeproj
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A && git commit -qm "Generated project for ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" xcodeproj
       - name: Pick simulator
         if: steps.has.outputs.app == '1'
         id: sim
