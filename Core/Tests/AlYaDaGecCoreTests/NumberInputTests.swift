@@ -21,4 +21,14 @@ final class NumberInputTests: XCTestCase {
         XCTAssertEqual(QuantityParser.parse("2.5"), 1)
         XCTAssertEqual(QuantityParser.parse("10000"), 10000)
     }
+
+    func test_editedValue_onlyReturnsRealChanges() {
+        let initial = Decimal(string: "13.6")!
+        XCTAssertNil(DecimalParser.editedValue("", from: initial))        // cleared field: keep saved value
+        XCTAssertNil(DecimalParser.editedValue("abc", from: initial))     // invalid: keep saved value
+        XCTAssertNil(DecimalParser.editedValue("13.60", from: initial))   // unchanged: don't write an override
+        XCTAssertEqual(DecimalParser.editedValue("12", from: initial), 12)
+        XCTAssertEqual(DecimalParser.editedValue("0", from: initial), 0)
+    }
 }
+
