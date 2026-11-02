@@ -24,21 +24,27 @@ jobs:
   app:
     name: App (xcodebuild test)
     runs-on: macos-15
-    if: hashFiles('App/project.yml') != ''
     steps:
       - uses: actions/checkout@v4
+      - name: Check app exists
+        id: has
+        run: test -f App/project.yml && echo app=1 >> "$GITHUB_OUTPUT" || echo app=0 >> "$GITHUB_OUTPUT"
       - name: Install XcodeGen
+        if: steps.has.outputs.app == '1'
         run: brew install xcodegen
       - name: Generate project
+        if: steps.has.outputs.app == '1'
         working-directory: App
         run: xcodegen generate
       - name: Pick simulator
+        if: steps.has.outputs.app == '1'
         id: sim
         run: |
           SIM=$(xcrun simctl list devices available | grep -E '^\s+iPhone 1[0-9]' | head -1 | sed -E 's/^ +//; s/ \(.*//')
           echo "Using simulator: $SIM"
           echo "name=$SIM" >> "$GITHUB_OUTPUT"
       - name: Test App
+        if: steps.has.outputs.app == '1'
         working-directory: App
         run: |
           set -o pipefail
@@ -47,7 +53,7 @@ jobs:
             -resultBundlePath ../AppTests.xcresult CODE_SIGNING_ALLOWED=NO 2>&1 | tee ../app-test.log | grep -E "error:|warning: |Test Case|Executed|\*\* TEST" || true
           exit ${PIPESTATUS[0]}
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.has.outputs.app == '1'
         with:
           name: app-test-log
           path: |
