@@ -38,7 +38,15 @@ final class ScreenshotTests: XCTestCase {
     }
 
     private func dismissKeyboard() {
-        app.navigationBars.firstMatch.tap()
+        if app.keyboards.firstMatch.exists {
+            app.navigationBars.firstMatch.tap()
+            _ = app.keyboards.firstMatch.waitForNonExistence(timeout: 3)
+        }
+    }
+
+    private func openTab(_ name: String) {
+        dismissKeyboard()
+        app.tabBars.buttons[name].tap()
     }
 
     private func clear() {
@@ -57,6 +65,7 @@ final class ScreenshotTests: XCTestCase {
         XCTAssertTrue(waitFor("BUY"))
         snap("01-buy")
 
+        dismissKeyboard()
         app.swipeUp()
         app.buttons["saveButton"].tap()
         clear()
@@ -68,6 +77,7 @@ final class ScreenshotTests: XCTestCase {
         dismissKeyboard()
         XCTAssertTrue(waitFor("PASS"))
         snap("02-pass")
+        dismissKeyboard()
         app.swipeUp()
         app.buttons["saveButton"].tap()
         clear()
@@ -76,21 +86,22 @@ final class ScreenshotTests: XCTestCase {
         type("buyField", "39.99")
         type("sellField", "89.99")
         dismissKeyboard()
+        dismissKeyboard()
         app.swipeUp()
         app.buttons["saveButton"].tap()
 
         // 3. Saved list.
-        app.tabBars.buttons["Saved"].tap()
+        openTab("Saved")
         XCTAssertTrue(waitFor("Wireless Earbuds"))
         snap("03-saved")
 
         // 4. Settings.
-        app.tabBars.buttons["Settings"].tap()
+        openTab("Settings")
         XCTAssertTrue(waitFor("Province"))
         snap("04-settings")
 
         // 5. Pro.
-        app.tabBars.buttons["Saved"].tap()
+        openTab("Saved")
         app.buttons["Export CSV"].tap()
         XCTAssertTrue(waitFor("Buy or Pass Pro"))
         sleep(2)
