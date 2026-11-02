@@ -30,6 +30,11 @@ Durum: Kullanıcı onayı bekliyor
 - Satış takibi
 - ABD desteği
 
+### Arayüz dili
+- Uygulama arayüzü İngilizce (en-CA) olur. Para birimi `$13.90`, yüzde `61.50%` biçiminde gösterilir.
+- Bu belgedeki Türkçe ekran adları sadece açıklama içindir.
+- Fransızca arayüz çevirisi 1. sürümün kapsamı dışındadır. Mağaza açıklaması ise İngilizce ve Fransızca olur.
+
 ## 3. Ekranlar
 
 ### 3.1 Hesapla (ana ekran)
@@ -56,8 +61,12 @@ Durum: Kullanıcı onayı bekliyor
 - **Silme:** Satır kaydırılarak silinir.
 
 ### 3.3 Ayarlar
-- **Eyalet/bölge seçimi:** Her eyaletin birleşik satış vergisi oranı uygulamada sabit tablo olarak bulunur.
+- **Eyalet/bölge seçimi:** Her eyalet için uygulamada iki oran sabit tablo olarak bulunur:
+  - Toplam alış vergisi oranı
+  - Geri alınamayan kısmın oranı (BC, MB ve SK'deki PST gibi)
 - **"GST/HST kayıtlıyım" anahtarı:** Varsayılan kapalıdır.
+  - Açıkken alışta sadece geri alınamayan vergi maliyete eklenir.
+  - Québec'te QST de geri alınabilir kabul edilir.
 - **Minimum ROI:** Varsayılan %30.
 - **Minimum net kâr:** Varsayılan 5 $.
 - **Platform ücretleri:** Her platform için komisyon oranı (%) ve ürün başı sabit ücret ($). Kullanıcı bunları düzenleyebilir ve "Varsayılana dön" düğmesiyle sıfırlayabilir.
@@ -80,7 +89,8 @@ Durum: Kullanıcı onayı bekliyor
 Tüm tutarlar CAD cinsindendir ve `Decimal` tipiyle hesaplanır. Görüntülenen değerler kuruşa yuvarlanır (yarım değerler yukarı yuvarlanır). Hesaplama ürün başına yapılır.
 
 ```
-alisVergisi    = gstHstKayitli ? 0 : alisFiyati × eyaletVergiOrani
+alisVergiOrani = gstHstKayitli ? eyaletGeriAlinamayanOran : eyaletToplamOran
+alisVergisi    = alisFiyati × alisVergiOrani
 gercekMaliyet  = alisFiyati + alisVergisi
 platformUcreti = satisFiyati × komisyonOrani + sabitUcret
 netKar         = satisFiyati − platformUcreti − kargo − gercekMaliyet
@@ -128,7 +138,9 @@ Proje SwiftUI ile yazılır ve iOS 17 ve üzerini hedefler. Hedef sürümün iOS
 | `SaveLimitPolicy` | "Kaydedilebilir mi?" kararı: Pro ise her zaman evet, değilse kayıt sayısı < 15 ise evet. | Yok |
 | `BarcodeScannerView` | `DataScannerViewController` sarmalayıcısı. Okunan barkodu geri bildirir. | VisionKit |
 | `ProStore` | StoreKit 2 ile ürünleri yükler, satın alma ve geri yükleme yapar, `isPro` durumunu tutar. | StoreKit |
-| `CSVExporter` | Kayıtları CSV metnine çevirir. | `SavedItem` |
+| `SavedRecord` | `SavedItem`'ın SwiftData'dan bağımsız düz kopyası. Linux'ta da test edilebilir. | Yok |
+| `CSVExporter` | `SavedRecord` listesini CSV metnine çevirir. | `SavedRecord` |
+| `DecimalParser` / `QuantityParser` | Kullanıcının yazdığı metni sayıya çevirir. `12.99`, `12,99`, `$12.99` ve `1,234.50` biçimlerini kabul eder. | Yok |
 | Ekranlar | `CalculateView`, `SavedListView`, `SavedDetailView`, `SettingsView`, `PaywallView`. Hesap yapmazlar, sadece gösterirler. | Yukarıdakiler |
 
 **`SavedItem` alanları:**
@@ -169,7 +181,9 @@ Sonuçlar kayıt anında hesaplanıp saklanır. Bu yüzden ayarlar sonradan değ
   - `FeeSettings`: Geçersiz oranların reddedilmesi ve "Varsayılana dön".
 - **StoreKit testi:** Xcode'un StoreKit yapılandırma dosyasıyla satın alma ve geri yükleme simülatörde denenir. Gerçek para harcanmaz.
 - **Elle test:** Gerçek iPhone'da barkod okuma ve kamera izni reddi senaryosu denenir.
-- **Geliştirme ortamı notu:** Bulut ortamında Xcode yok. Swift testleri kullanıcının Mac'inde Xcode ile çalıştırılır. Saf mantık birimleri (`ProfitCalculator`, `SaveLimitPolicy`, `CSVExporter`) mümkünse Linux'ta Swift Package olarak da test edilir.
+- **Geliştirme ortamı notu:** Bulut ortamında Swift kurulamıyor. Tüm derleme ve testler kullanıcının Mac'inde yapılır:
+  - Saf mantık birimleri ayrı bir Swift paketinde (`Core`) bulunur ve `swift test` ile test edilir.
+  - Uygulama `xcodebuild test` ile iOS simülatöründe test edilir.
 
 ## 8. Yayın için gerekenler (kapsam içi, son aşama)
 
