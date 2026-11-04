@@ -14,7 +14,7 @@ Standing in the aisle? Scan, enter two prices and know in seconds whether the de
 **Description:**
 Buy or Pass tells resellers in Canada whether an item is worth buying — before it goes in the cart.
 
-Scan the barcode, enter what it costs and what it sells for, pick where you'll sell it, and get a clear BUY or PASS with your real numbers:
+Scan the barcode and the product name and photo fill in. Check the price on Amazon.ca or eBay sold listings without leaving the app, tap Use this price, and get a clear BUY or PASS with your real numbers:
 
 • Net profit per item and for the whole lot
 • ROI and profit margin
@@ -23,7 +23,7 @@ Scan the barcode, enter what it costs and what it sells for, pick where you'll s
 • Amazon.ca, eBay, Facebook Marketplace and Kijiji fees
 • Your own rules: set the minimum ROI and profit that count as a BUY
 
-Save the deals you find and compare them later. Everything stays on your iPhone — no account, no tracking.
+Save the deals you find and compare them later. Your items and settings stay on your iPhone — no account, no tracking.
 
 BUY OR PASS PRO
 • Unlimited saved items (free: 15)
@@ -51,7 +51,7 @@ Devant le rayon? Scannez, entrez deux prix et sachez en quelques secondes si l'a
 **Description:**
 Buy or Pass indique aux revendeurs du Canada si un article vaut la peine d'être acheté, avant qu'il n'entre dans le panier.
 
-Scannez le code-barres, entrez le prix d'achat et le prix de revente, choisissez où vous le vendrez, et obtenez un BUY ou PASS clair avec vos vrais chiffres :
+Scannez le code-barres : le nom et la photo du produit s'affichent. Vérifiez le prix sur Amazon.ca ou dans les ventes conclues d'eBay sans quitter l'application, touchez Use this price, et obtenez un BUY ou PASS clair avec vos vrais chiffres :
 
 • Profit net par article et pour tout le lot
 • Rendement (ROI) et marge bénéficiaire
@@ -60,7 +60,7 @@ Scannez le code-barres, entrez le prix d'achat et le prix de revente, choisissez
 • Frais d'Amazon.ca, eBay, Facebook Marketplace et Kijiji
 • Vos propres règles : ROI et profit minimums pour un BUY
 
-Enregistrez les aubaines trouvées et comparez-les plus tard. Tout reste sur votre iPhone — aucun compte, aucun suivi.
+Enregistrez les aubaines trouvées et comparez-les plus tard. Vos articles et réglages restent sur votre iPhone — aucun compte, aucun suivi.
 
 BUY OR PASS PRO
 • Articles enregistrés illimités (gratuit : 15)

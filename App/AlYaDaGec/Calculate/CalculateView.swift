@@ -5,6 +5,7 @@ struct CalculateView: View {
     @Bindable var vm: CalculateViewModel
     var onScan: (() -> Void)?
     var onSave: (() -> Void)?
+    @State private var openCheck: PriceCheck?
 
     var body: some View {
         Form {
@@ -18,6 +19,14 @@ struct CalculateView: View {
                 HStack {
                     TextField("Barcode", text: $vm.barcode)
                         .keyboardType(.numberPad)
+                        .accessibilityIdentifier("barcodeField")
+                    if !vm.barcode.trimmingCharacters(in: .whitespaces).isEmpty && vm.lookupState != .loading {
+                        Button("Look up") {
+                            hideKeyboard()
+                            Task { await vm.lookUp() }
+                        }
+                        .buttonStyle(.borderless)
+                    }
                     if let onScan {
                         Button(action: onScan) {
                             Label("Scan", systemImage: "barcode.viewfinder")
@@ -25,8 +34,23 @@ struct CalculateView: View {
                         .buttonStyle(.borderless)
                     }
                 }
+                ProductCard(vm: vm)
                 TextField("Name (optional)", text: $vm.name)
                     .accessibilityIdentifier("nameField")
+                HStack(spacing: 12) {
+                    ForEach(PriceCheck.allCases, id: \.self) { check in
+                        Button {
+                            hideKeyboard()
+                            openCheck = check
+                        } label: {
+                            Label(check.title, systemImage: check == .amazonCA ? "cart" : "tag")
+                                .font(.subheadline)
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(.bordered)
+                        .disabled(vm.priceCheckURL(check) == nil)
+                    }
+                }
             }
 
             Section("Prices (CAD)") {
@@ -63,6 +87,11 @@ struct CalculateView: View {
             }
         }
         .scrollDismissesKeyboard(.interactively)
+        .sheet(item: $openCheck) { check in
+            if let url = vm.priceCheckURL(check) {
+                PriceCheckSheet(check: check, url: url) { price in vm.applyPrice(price, from: check) }
+            }
+        }
         .toolbar {
             ToolbarItemGroup(placement: .keyboard) {
                 Spacer()

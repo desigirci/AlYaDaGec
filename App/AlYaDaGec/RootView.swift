@@ -41,7 +41,10 @@ struct RootView: View {
             .tabItem { Label("Settings", systemImage: "gearshape") }
         }
         .sheet(isPresented: $showScanner) {
-            ScannerSheet { calculator.barcode = $0 }
+            ScannerSheet { code in
+                calculator.barcode = code
+                Task { await calculator.lookUp() }
+            }
         }
         .sheet(isPresented: $showPaywall) {
             PaywallView(store: pro)

@@ -16,6 +16,8 @@ public enum LookupResult: Equatable, Sendable {
     case dailyLimitReached
     case tooFast
     case unavailable
+    /// No internet connection (set by the app's network client, never by `parse`).
+    case offline
 }
 
 /// UPCitemdb free trial: 100 lookups a day per device, no key.
