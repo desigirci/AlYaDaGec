@@ -1,0 +1,1059 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test -project AlYaDaGec.xcodeproj -scheme Screenshots -destination id=05149308-5C0B-4991-A958-E061DE68556F CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  AlYaDaGecCore: /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:05149308-5C0B-4991-A958-E061DE68556F, OS:18.5, name:iPhone 16 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:05149308-5C0B-4991-A958-E061DE68556F, OS:18.5, name:iPhone 16 Pro Max }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (4 targets)
+    Target 'AlYaDaGecUITests' in project 'AlYaDaGec'
+        ➜ Explicit dependency on target 'AlYaDaGec' in project 'AlYaDaGec'
+    Target 'AlYaDaGec' in project 'AlYaDaGec'
+        ➜ Explicit dependency on target 'AlYaDaGecCore' in project 'AlYaDaGecCore'
+    Target 'AlYaDaGecCore' in project 'AlYaDaGecCore'
+        ➜ Explicit dependency on target 'AlYaDaGecCore' in project 'AlYaDaGecCore'
+    Target 'AlYaDaGecCore' in project 'AlYaDaGecCore' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 9ee6e0ffd7d93436d78e9b33da1634cf
+Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/XCBuildData/9ee6e0ffd7d93436d78e9b33da1634cf.xcbuilddata
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -o /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec-f76946dbdca70ac212ccf06a0c584983-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec-f76946dbdca70ac212ccf06a0c584983-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/PackageFrameworks
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/PackageFrameworks
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/empty-AlYaDaGecUITests.plist (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/empty-AlYaDaGecUITests.plist
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/ProductTypeInfoPlistAdditions.plist (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests_const_extract_protocols.json (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.SwiftFileList (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.SwiftConstValuesFileList (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.LinkFileList (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests-OutputFileMap.json (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests.hmap (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests.DependencyStaticMetadataFileList (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests.DependencyMetadataFileList (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-project-headers.hmap (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-own-target-headers.hmap (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-generated-files.hmap (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-all-target-headers.hmap (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-all-non-framework-target-headers.hmap (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore_const_extract_protocols.json (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.SwiftFileList (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.SwiftConstValuesFileList (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.LinkFileList (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore-OutputFileMap.json (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/AlYaDaGecCore.modulemap (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/AlYaDaGecCore.modulemap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/AlYaDaGecCore.DependencyStaticMetadataFileList (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/AlYaDaGecCore.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/AlYaDaGecCore.DependencyMetadataFileList (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/AlYaDaGecCore.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec_const_extract_protocols.json (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.SwiftFileList (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.SwiftConstValuesFileList (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.SwiftConstValuesFileList
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator/AlYaDaGecCore.modulemap /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/AlYaDaGecCore.modulemap (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/AlYaDaGecCore.modulemap /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.LinkFileList (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec-OutputFileMap.json (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec.hmap (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec.DependencyStaticMetadataFileList (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec.DependencyMetadataFileList (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-project-headers.hmap (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-own-target-headers.hmap (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-generated-files.hmap (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-all-target-headers.hmap (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-all-non-framework-target-headers.hmap (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-DebugDylibPath-normal-arm64.txt (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-DebugDylibInstallName-normal-arm64.txt (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app
+
+SwiftDriver AlYaDaGecCore normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AlYaDaGecCore -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -package-name core -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore_const_extract_protocols.json -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore-Swift.h -working-directory /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ NumberInput.swift,\ Platform.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/NumberInput.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/Platform.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/NumberInput.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/Platform.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ AlYaDaGecCore (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+
+EmitSwiftModule normal arm64 (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    
+
+SwiftCompile normal arm64 Compiling\ SaveLimitPolicy.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/SaveLimitPolicy.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/SaveLimitPolicy.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    
+
+SwiftCompile normal arm64 Compiling\ FeeSettings.swift,\ MoneyFormat.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/FeeSettings.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/MoneyFormat.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/FeeSettings.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/MoneyFormat.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    
+
+SwiftCompile normal arm64 Compiling\ ProductLookup.swift,\ ProfitCalculator.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/ProductLookup.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/ProfitCalculator.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/ProductLookup.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/ProfitCalculator.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    
+
+SwiftCompile normal arm64 Compiling\ CSVExporter.swift,\ FeeDefaults.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/CSVExporter.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/FeeDefaults.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/CSVExporter.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/Core/Sources/AlYaDaGecCore/FeeDefaults.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for AlYaDaGecCore (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+
+SwiftDriver\ Compilation\ Requirements AlYaDaGecCore normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AlYaDaGecCore -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -package-name core -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore_const_extract_protocols.json -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore-Swift.h -working-directory /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling SaveLimitPolicy.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+
+SwiftMergeGeneratedHeaders /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator/AlYaDaGecCore-Swift.h /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore-Swift.h (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore-Swift.h -o /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator/AlYaDaGecCore-Swift.h
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftmodule (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftdoc (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.abi.json (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftsourceinfo (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_output/unthinned (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_output/thinned (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Assets.xcassets (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Assets.xcassets --compile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 17.0 --platform iphonesimulator --bundle-identifier com.alyadagec.app --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Assets.xcassets (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Assets.xcassets --compile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone17,2 --filter-for-device-os-version 18.5 --development-region en --target-device iphone --minimum-deployment-target 17.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriverJobDiscovery normal arm64 Compiling CSVExporter.swift, FeeDefaults.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+
+SwiftDriver AlYaDaGec normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AlYaDaGec -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec-f76946dbdca70ac212ccf06a0c584983-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec-Swift.h -working-directory /Users/runner/work/AlYaDaGec/AlYaDaGec/App -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling NumberInput.swift, Platform.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+
+SwiftDriverJobDiscovery normal arm64 Compiling FeeSettings.swift, MoneyFormat.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+
+SwiftDriverJobDiscovery normal arm64 Compiling ProductLookup.swift, ProfitCalculator.swift (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+
+SwiftDriver\ Compilation AlYaDaGecCore normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AlYaDaGecCore -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -package-name core -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore_const_extract_protocols.json -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore-Swift.h -working-directory /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.o normal (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -r -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftmodule -o /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.o
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ AlYaDaGec (in target 'AlYaDaGec' from project 'AlYaDaGec')
+EmitSwiftModule normal arm64 (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 Compiling\ SavedListView.swift,\ SettingsModel.swift,\ SettingsView.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Saved/SavedListView.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Settings/SettingsModel.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Settings/SettingsView.swift /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Saved/SavedListView.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Settings/SettingsModel.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Settings/SettingsView.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 Compiling\ RootView.swift,\ SaveAction.swift,\ SavedDetailView.swift,\ SavedItem.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/RootView.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Saved/SaveAction.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Saved/SavedDetailView.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Models/SavedItem.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/RootView.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Saved/SaveAction.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Saved/SavedDetailView.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Models/SavedItem.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 Compiling\ ProStore.swift,\ ProductCard.swift,\ ProductLookupClient.swift,\ ResultCard.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Pro/ProStore.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Lookup/ProductCard.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Lookup/ProductLookupClient.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Calculate/ResultCard.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Pro/ProStore.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Lookup/ProductCard.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Lookup/ProductLookupClient.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Calculate/ResultCard.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 Compiling\ AlYaDaGecApp.swift,\ BarcodeScannerView.swift,\ CSVFile.swift,\ CalculateView.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/AlYaDaGecApp.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Scanner/BarcodeScannerView.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Saved/CSVFile.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Calculate/CalculateView.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/AlYaDaGecApp.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Scanner/BarcodeScannerView.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Saved/CSVFile.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Calculate/CalculateView.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+LinkAssetCatalog /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Assets.xcassets (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-linkAssetCatalog --thinned /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app --plist-output /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/Assets.car (in target 'AlYaDaGec' from project 'AlYaDaGec')
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/AppIcon76x76@2x~ipad.png (in target 'AlYaDaGec' from project 'AlYaDaGec')
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/AppIcon60x60@2x.png (in target 'AlYaDaGec' from project 'AlYaDaGec')
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for AlYaDaGec (in target 'AlYaDaGec' from project 'AlYaDaGec')
+
+SwiftDriver\ Compilation\ Requirements AlYaDaGec normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AlYaDaGec -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec-f76946dbdca70ac212ccf06a0c584983-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec-Swift.h -working-directory /Users/runner/work/AlYaDaGec/AlYaDaGec/App -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ CalculateViewModel.swift,\ KeyboardHelpers.swift,\ PaywallView.swift,\ PriceCheckSheet.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Calculate/CalculateViewModel.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/KeyboardHelpers.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Pro/PaywallView.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Lookup/PriceCheckSheet.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Calculate/CalculateViewModel.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/KeyboardHelpers.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Pro/PaywallView.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Lookup/PriceCheckSheet.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/AlYaDaGec-Swift.h /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec-Swift.h (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec-Swift.h -o /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/AlYaDaGec-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling RootView.swift, SaveAction.swift, SavedDetailView.swift, SavedItem.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.swiftmodule (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.swiftdoc (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.abi.json (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+SwiftDriverJobDiscovery normal arm64 Compiling SavedListView.swift, SettingsModel.swift, SettingsView.swift, GeneratedAssetSymbols.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.swiftsourceinfo (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+ExtractAppIntentsMetadata (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name AlYaDaGecCore --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 17.0 --bundle-identifier core.AlYaDaGecCore --output /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.appintents --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.o --dependency-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore_dependency_info.dat --stringsdata-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.SwiftFileList --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/AlYaDaGecCore.DependencyMetadataFileList --static-metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/AlYaDaGecCore.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.SwiftConstValuesFileList --force --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-11-04 05:04:51.365 appintentsmetadataprocessor[4673:19281] Starting appintentsmetadataprocessor export
+2026-11-04 05:04:51.426 appintentsmetadataprocessor[4673:19281] Extracted no relevant App Intents symbols, skipping writing output
+
+SwiftDriver AlYaDaGecUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AlYaDaGecUITests -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec-f76946dbdca70ac212ccf06a0c584983-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests-Swift.h -working-directory /Users/runner/work/AlYaDaGec/AlYaDaGec/App -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ AlYaDaGecUITests (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGecUITests/ScreenshotTests.swift (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftCompile normal arm64 Compiling\ ScreenshotTests.swift /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGecUITests/ScreenshotTests.swift (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+SwiftCompile normal arm64 /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGecUITests/ScreenshotTests.swift (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling ProStore.swift, ProductCard.swift, ProductLookupClient.swift, ResultCard.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+
+RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.o (in target 'AlYaDaGecCore' from project 'AlYaDaGecCore')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/Core
+    builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecCore.o
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/__preview.dylib normal (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -install_name @rpath/AlYaDaGec.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec_dependency_info.dat -o /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/__preview.dylib
+
+ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/Info.plist /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Info.plist (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-infoPlistUtility /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/assetcatalog_generated_info.plist -o /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/Info.plist
+
+CpResource /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/PrivacyInfo.xcprivacy /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/PrivacyInfo.xcprivacy (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/AlYaDaGec/AlYaDaGec/App/AlYaDaGec/PrivacyInfo.xcprivacy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app
+
+SwiftDriverJobDiscovery normal arm64 Compiling CalculateViewModel.swift, KeyboardHelpers.swift, PaywallView.swift, PriceCheckSheet.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+
+SwiftDriverJobDiscovery normal arm64 Compiling AlYaDaGecApp.swift, BarcodeScannerView.swift, CSVFile.swift, CalculateView.swift (in target 'AlYaDaGec' from project 'AlYaDaGec')
+
+SwiftDriver\ Compilation AlYaDaGec normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AlYaDaGec -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec-f76946dbdca70ac212ccf06a0c584983-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec-Swift.h -working-directory /Users/runner/work/AlYaDaGec/AlYaDaGec/App -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/AlYaDaGec.debug.dylib normal (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -filelist /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.LinkFileList -install_name @rpath/AlYaDaGec.debug.dylib -Xlinker -rpath -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.swiftmodule -Wl,-no_warn_duplicate_libraries -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/AlYaDaGec.debug.dylib -Xlinker -add_ast_path -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGecCore.build/Debug-iphonesimulator/AlYaDaGecCore.build/Objects-normal/arm64/AlYaDaGecCore.swiftmodule
+
+ConstructStubExecutorLinkFileList /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-ExecutorLinkFileList-normal-arm64.txt (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    construct-stub-executor-link-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/AlYaDaGec.debug.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'AlYaDaGec' from project 'AlYaDaGec')
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/AlYaDaGec normal (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec-ExecutorLinkFileList-normal-arm64.txt /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/AlYaDaGec.debug.dylib -o /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/AlYaDaGec
+
+CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/AlYaDaGec.debug.dylib --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name AlYaDaGec --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.alyadagec.app --output /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/AlYaDaGec --dependency-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec_dependency_info.dat --stringsdata-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.SwiftFileList --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec.DependencyMetadataFileList --static-metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/Objects-normal/arm64/AlYaDaGec.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-11-04 05:04:52.520 appintentsmetadataprocessor[4688:19420] Starting appintentsmetadataprocessor export
+2026-11-04 05:04:52.522 appintentsmetadataprocessor[4688:19420] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/ssu --bundle-id com.alyadagec.app --product-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app/Metadata.appintents --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec.build/AlYaDaGec.DependencyMetadataFileList --archive-ssu-assets
+2026-11-04 05:04:52.551 appintentsnltrainingprocessor[4689:19421] Parsing options for appintentsnltrainingprocessor
+2026-11-04 05:04:52.552 appintentsnltrainingprocessor[4689:19421] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app
+
+Validate /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-validationUtility /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app -infoplist-subpath Info.plist
+
+Touch /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app (in target 'AlYaDaGec' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /usr/bin/touch -c /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGec.app
+
+ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/Info.plist /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/empty-AlYaDaGecUITests.plist (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-infoPlistUtility /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/empty-AlYaDaGecUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for AlYaDaGecUITests (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+
+SwiftDriver\ Compilation\ Requirements AlYaDaGecUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AlYaDaGecUITests -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec-f76946dbdca70ac212ccf06a0c584983-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests-Swift.h -working-directory /Users/runner/work/AlYaDaGec/AlYaDaGec/App -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources/AlYaDaGecUITests-Swift.h /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests-Swift.h (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests-Swift.h -o /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources/AlYaDaGecUITests-Swift.h
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.abi.json (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.swiftmodule (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.swiftdoc (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.swiftsourceinfo (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling ScreenshotTests.swift (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+
+SwiftDriver\ Compilation AlYaDaGecUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AlYaDaGecUITests -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGec-f76946dbdca70ac212ccf06a0c584983-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests-Swift.h -working-directory /Users/runner/work/AlYaDaGec/AlYaDaGec/App -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/AlYaDaGecUITests normal (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -bundle -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.LinkFileList -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.swiftmodule -framework XCTest -lXCTestSwiftSupport -o /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/AlYaDaGecUITests
+
+CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/AlYaDaGecUITests --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name AlYaDaGecUITests --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.alyadagec.AlYaDaGecUITests --output /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/AlYaDaGecUITests --dependency-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests_dependency_info.dat --stringsdata-file /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.SwiftFileList --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/Objects-normal/arm64/AlYaDaGecUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-11-04 05:04:55.932 appintentsmetadataprocessor[5152:20486] Starting appintentsmetadataprocessor export
+2026-11-04 05:04:55.934 appintentsmetadataprocessor[5152:20486] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/ssu --bundle-id com.alyadagec.AlYaDaGecUITests --product-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/Metadata.appintents --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Intermediates.noindex/AlYaDaGec.build/Debug-iphonesimulator/AlYaDaGecUITests.build/AlYaDaGecUITests.DependencyMetadataFileList --archive-ssu-assets
+2026-11-04 05:04:55.950 appintentsnltrainingprocessor[5153:20487] Parsing options for appintentsnltrainingprocessor
+2026-11-04 05:04:55.951 appintentsnltrainingprocessor[5153:20487] No AppShortcuts found - Skipping.
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app
+
+CopyPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Info.plist /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME AlYaDaGecUITests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER com.alyadagec.AlYaDaGecUITests.xctrunner --macro-expansion TESTPRODUCTNAME AlYaDaGecUITests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER com.alyadagec.AlYaDaGecUITests --copy-value UIDeviceFamily /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest/Info.plist --outdir /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app -- /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+CopyAndPreserveArchs /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/AlYaDaGecUITests-Runner (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/AlYaDaGecUITests-Runner -extract arm64
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PkgInfo /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/Frameworks
+
+RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest
+
+Touch /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest (in target 'AlYaDaGecUITests' from project 'AlYaDaGec')
+    cd /Users/runner/work/AlYaDaGec/AlYaDaGec/App
+    /usr/bin/touch -c /Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Build/Products/Debug-iphonesimulator/AlYaDaGecUITests-Runner.app/PlugIns/AlYaDaGecUITests.xctest
+
+2026-11-04 05:05:10.570564+0000 AlYaDaGecUITests-Runner[5274:21308] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-11-04 05:05:14.568.
+Test Suite 'AlYaDaGecUITests.xctest' started at 2026-11-04 05:05:14.569.
+Test Suite 'ScreenshotTests' started at 2026-11-04 05:05:14.570.
+Test Case '-[AlYaDaGecUITests.ScreenshotTests test_appStoreScreenshots]' started.
+    t =     0.00s Start Test at 2026-11-04 05:05:14.570
+    t =     0.50s Set Up
+    t =     0.51s     Open com.alyadagec.app
+    t =     0.51s         Launch com.alyadagec.app
+    t =     2.39s             Setting up automation session
+    t =     3.55s             Wait for com.alyadagec.app to idle
+    t =     5.44s Waiting 5.0s for "nameField" TextField to exist
+    t =     6.44s     Checking `Expect predicate `existsNoRetry == 1` for object "nameField" TextField`
+    t =     6.44s         Checking existence of `"nameField" TextField`
+    t =     6.60s Tap "nameField" TextField
+    t =     6.60s     Wait for com.alyadagec.app to idle
+    t =     6.61s     Find the "nameField" TextField
+    t =     6.66s     Check for interrupting elements affecting "nameField" TextField
+    t =     6.72s     Synthesize event
+    t =     7.15s     Wait for com.alyadagec.app to idle
+    t =     8.06s Type 'LEGO Classic Brick...' into "nameField" TextField
+    t =     8.06s     Wait for com.alyadagec.app to idle
+    t =     8.50s     Find the "nameField" TextField
+    t =     8.89s     Check for interrupting elements affecting "nameField" TextField
+    t =     9.02s     Synthesize event
+    t =     9.59s     Wait for com.alyadagec.app to idle
+    t =     9.59s Waiting 5.0s for "buyField" TextField to exist
+    t =    10.61s     Checking `Expect predicate `existsNoRetry == 1` for object "buyField" TextField`
+    t =    10.61s         Checking existence of `"buyField" TextField`
+    t =    10.68s Tap "buyField" TextField
+    t =    10.69s     Wait for com.alyadagec.app to idle
+    t =    10.69s     Find the "buyField" TextField
+    t =    10.74s     Check for interrupting elements affecting "buyField" TextField
+    t =    10.79s     Synthesize event
+    t =    10.81s         Scroll element to visible
+    t =    10.81s         Find the "buyField" TextField
+    t =    10.89s         Computed hit point {259.83333333333337, 168.33333333333331} after scrolling to visible
+    t =    11.18s     Wait for com.alyadagec.app to idle
+    t =    11.21s Type '34.99' into "buyField" TextField
+    t =    11.21s     Wait for com.alyadagec.app to idle
+    t =    11.21s     Find the "buyField" TextField
+    t =    11.30s     Check for interrupting elements affecting "buyField" TextField
+    t =    11.43s     Synthesize event
+    t =    11.72s     Wait for com.alyadagec.app to idle
+    t =    11.73s Waiting 5.0s for "sellField" TextField to exist
+    t =    12.76s     Checking `Expect predicate `existsNoRetry == 1` for object "sellField" TextField`
+    t =    12.76s         Checking existence of `"sellField" TextField`
+    t =    12.81s Tap "sellField" TextField
+    t =    12.81s     Wait for com.alyadagec.app to idle
+    t =    12.81s     Find the "sellField" TextField
+    t =    12.86s     Check for interrupting elements affecting "sellField" TextField
+    t =    12.91s     Synthesize event
+    t =    13.20s     Wait for com.alyadagec.app to idle
+    t =    13.20s Type '69.99' into "sellField" TextField
+    t =    13.20s     Wait for com.alyadagec.app to idle
+    t =    13.21s     Find the "sellField" TextField
+    t =    13.26s     Check for interrupting elements affecting "sellField" TextField
+    t =    13.31s     Synthesize event
+    t =    13.60s     Wait for com.alyadagec.app to idle
+    t =    13.60s Waiting 5.0s for "quantityField" TextField to exist
+    t =    14.62s     Checking `Expect predicate `existsNoRetry == 1` for object "quantityField" TextField`
+    t =    14.62s         Checking existence of `"quantityField" TextField`
+    t =    14.66s Tap "quantityField" TextField
+    t =    14.66s     Wait for com.alyadagec.app to idle
+    t =    14.67s     Find the "quantityField" TextField
+    t =    14.72s     Check for interrupting elements affecting "quantityField" TextField
+    t =    14.76s     Synthesize event
+    t =    14.77s         Scroll element to visible
+    t =    14.78s         Find the "quantityField" TextField
+    t =    14.85s         Computed hit point {256.33333333333337, 345.33333333333331} after scrolling to visible
+    t =    15.14s     Wait for com.alyadagec.app to idle
+    t =    15.14s Type '4' into "quantityField" TextField
+    t =    15.14s     Wait for com.alyadagec.app to idle
+    t =    15.15s     Find the "quantityField" TextField
+    t =    15.20s     Check for interrupting elements affecting "quantityField" TextField
+    t =    15.25s     Synthesize event
+    t =    15.47s     Wait for com.alyadagec.app to idle
+    t =    15.47s Checking existence of `Keyboard (First Match)`
+    t =    15.49s Tap "Done" Button
+    t =    15.49s     Wait for com.alyadagec.app to idle
+    t =    15.50s     Find the "Done" Button
+    t =    15.58s     Check for interrupting elements affecting "keyboardDone" Button
+    t =    15.63s     Synthesize event
+    t =    15.93s     Wait for com.alyadagec.app to idle
+    t =    16.29s Waiting 3.0s for Keyboard (First Match) to not exist
+    t =    17.30s     Checking `Expect predicate `existsNoRetry == 0` for object Keyboard (First Match)`
+    t =    17.30s         Checking existence of `Keyboard (First Match)`
+    t =    17.45s Swipe down Target Application 'com.alyadagec.app'
+    t =    17.45s     Wait for com.alyadagec.app to idle
+    t =    17.45s     Find the Target Application 'com.alyadagec.app'
+    t =    17.48s     Check for interrupting elements affecting "Buy or Pass" Application
+    t =    17.54s     Synthesize event
+    t =    17.96s     Wait for com.alyadagec.app to idle
+    t =    18.42s Waiting 5.0s for Any (First Match) to exist
+    t =    19.44s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    19.44s         Checking existence of `Any (First Match)`
+    t =    19.69s Added attachment named '01-buy'
+    t =    19.70s Checking existence of `Keyboard (First Match)`
+    t =    19.86s Swipe up Target Application 'com.alyadagec.app'
+    t =    19.86s     Wait for com.alyadagec.app to idle
+    t =    19.86s     Find the Target Application 'com.alyadagec.app'
+    t =    19.90s     Check for interrupting elements affecting "Buy or Pass" Application
+    t =    19.94s     Synthesize event
+    t =    20.37s     Wait for com.alyadagec.app to idle
+    t =    20.86s Tap "saveButton" Button
+    t =    20.86s     Wait for com.alyadagec.app to idle
+    t =    20.86s     Find the "saveButton" Button
+    t =    20.91s     Check for interrupting elements affecting "saveButton" Button
+    t =    20.96s     Synthesize event
+    t =    21.26s     Wait for com.alyadagec.app to idle
+    t =    21.41s Swipe up Target Application 'com.alyadagec.app'
+    t =    21.41s     Wait for com.alyadagec.app to idle
+    t =    21.41s     Find the Target Application 'com.alyadagec.app'
+    t =    21.45s     Check for interrupting elements affecting "Buy or Pass" Application
+    t =    21.50s     Synthesize event
+    t =    21.93s     Wait for com.alyadagec.app to idle
+    t =    22.42s Tap "Clear" Button
+    t =    22.42s     Wait for com.alyadagec.app to idle
+    t =    22.43s     Find the "Clear" Button
+    t =    22.49s     Check for interrupting elements affecting "Clear" Button
+    t =    22.54s     Synthesize event
+    t =    22.83s     Wait for com.alyadagec.app to idle
+    t =    22.97s Swipe down Target Application 'com.alyadagec.app'
+    t =    22.97s     Wait for com.alyadagec.app to idle
+    t =    22.98s     Find the Target Application 'com.alyadagec.app'
+    t =    23.02s     Check for interrupting elements affecting "Buy or Pass" Application
+    t =    23.07s     Synthesize event
+    t =    23.49s     Wait for com.alyadagec.app to idle
+    t =    24.00s Waiting 5.0s for "nameField" TextField to exist
+    t =    25.02s     Checking `Expect predicate `existsNoRetry == 1` for object "nameField" TextField`
+    t =    25.02s         Checking existence of `"nameField" TextField`
+    t =    25.07s Tap "nameField" TextField
+    t =    25.07s     Wait for com.alyadagec.app to idle
+    t =    25.27s     Find the "nameField" TextField
+    t =    25.32s     Check for interrupting elements affecting "nameField" TextField
+    t =    25.37s     Synthesize event
+    t =    25.67s     Wait for com.alyadagec.app to idle
+    t =    26.13s Type 'Stainless Water Bo...' into "nameField" TextField
+    t =    26.13s     Wait for com.alyadagec.app to idle
+    t =    26.14s     Find the "nameField" TextField
+    t =    26.24s     Check for interrupting elements affecting "nameField" TextField
+    t =    26.39s     Synthesize event
+    t =    26.96s     Wait for com.alyadagec.app to idle
+    t =    26.97s Waiting 5.0s for "buyField" TextField to exist
+    t =    28.01s     Checking `Expect predicate `existsNoRetry == 1` for object "buyField" TextField`
+    t =    28.01s         Checking existence of `"buyField" TextField`
+    t =    28.19s Tap "buyField" TextField
+    t =    28.19s     Wait for com.alyadagec.app to idle
+    t =    28.19s     Find the "buyField" TextField
+    t =    28.29s     Check for interrupting elements affecting "buyField" TextField
+    t =    28.36s     Synthesize event
+    t =    28.38s         Scroll element to visible
+    t =    28.38s         Find the "buyField" TextField
+    t =    28.50s         Computed hit point {259.83333333333337, 168.33333333333331} after scrolling to visible
+    t =    28.79s     Wait for com.alyadagec.app to idle
+    t =    28.82s Type '18.97' into "buyField" TextField
+    t =    28.82s     Wait for com.alyadagec.app to idle
+    t =    28.83s     Find the "buyField" TextField
+    t =    28.88s     Check for interrupting elements affecting "buyField" TextField
+    t =    28.94s     Synthesize event
+    t =    29.23s     Wait for com.alyadagec.app to idle
+    t =    29.23s Waiting 5.0s for "sellField" TextField to exist
+    t =    30.26s     Checking `Expect predicate `existsNoRetry == 1` for object "sellField" TextField`
+    t =    30.26s         Checking existence of `"sellField" TextField`
+    t =    30.31s Tap "sellField" TextField
+    t =    30.31s     Wait for com.alyadagec.app to idle
+    t =    30.31s     Find the "sellField" TextField
+    t =    30.38s     Check for interrupting elements affecting "sellField" TextField
+    t =    30.43s     Synthesize event
+    t =    30.73s     Wait for com.alyadagec.app to idle
+    t =    30.74s Type '29.99' into "sellField" TextField
+    t =    30.74s     Wait for com.alyadagec.app to idle
+    t =    30.75s     Find the "sellField" TextField
+    t =    30.85s     Check for interrupting elements affecting "sellField" TextField
+    t =    30.92s     Synthesize event
+    t =    31.21s     Wait for com.alyadagec.app to idle
+    t =    31.21s Checking existence of `Keyboard (First Match)`
+    t =    31.24s Tap "Done" Button
+    t =    31.24s     Wait for com.alyadagec.app to idle
+    t =    31.24s     Find the "Done" Button
+    t =    31.33s     Check for interrupting elements affecting "keyboardDone" Button
+    t =    31.40s     Synthesize event
+    t =    31.72s     Wait for com.alyadagec.app to idle
+    t =    32.07s Waiting 3.0s for Keyboard (First Match) to not exist
+    t =    33.14s     Checking `Expect predicate `existsNoRetry == 0` for object Keyboard (First Match)`
+    t =    33.15s         Checking existence of `Keyboard (First Match)`
+    t =    33.28s Swipe down Target Application 'com.alyadagec.app'
+    t =    33.28s     Wait for com.alyadagec.app to idle
+    t =    33.28s     Find the Target Application 'com.alyadagec.app'
+    t =    33.31s     Check for interrupting elements affecting "Buy or Pass" Application
+    t =    33.35s     Synthesize event
+    t =    33.76s     Wait for com.alyadagec.app to idle
+    t =    34.25s Waiting 5.0s for Any (First Match) to exist
+    t =    35.30s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    35.30s         Checking existence of `Any (First Match)`
+    t =    35.53s Added attachment named '02-pass'
+    t =    35.53s Checking existence of `Keyboard (First Match)`
+    t =    35.68s Swipe up Target Application 'com.alyadagec.app'
+    t =    35.68s     Wait for com.alyadagec.app to idle
+    t =    35.69s     Find the Target Application 'com.alyadagec.app'
+    t =    35.72s     Check for interrupting elements affecting "Buy or Pass" Application
+    t =    35.77s     Synthesize event
+    t =    36.19s     Wait for com.alyadagec.app to idle
+    t =    36.65s Tap "saveButton" Button
+    t =    36.65s     Wait for com.alyadagec.app to idle
+    t =    36.66s     Find the "saveButton" Button
+    t =    36.71s     Check for interrupting elements affecting "saveButton" Button
+    t =    36.76s     Synthesize event
+    t =    37.06s     Wait for com.alyadagec.app to idle
+    t =    37.18s Swipe up Target Application 'com.alyadagec.app'
+    t =    37.18s     Wait for com.alyadagec.app to idle
+    t =    37.19s     Find the Target Application 'com.alyadagec.app'
+    t =    37.23s     Check for interrupting elements affecting "Buy or Pass" Application
+    t =    37.27s     Synthesize event
+    t =    37.73s     Wait for com.alyadagec.app to idle
+    t =    38.20s Tap "Clear" Button
+    t =    38.20s     Wait for com.alyadagec.app to idle
+    t =    38.20s     Find the "Clear" Button
+    t =    38.25s     Check for interrupting elements affecting "Clear" Button
+    t =    38.29s     Synthesize event
+    t =    38.59s     Wait for com.alyadagec.app to idle
+    t =    38.73s Swipe down Target Application 'com.alyadagec.app'
+    t =    38.73s     Wait for com.alyadagec.app to idle
+    t =    38.73s     Find the Target Application 'com.alyadagec.app'
+    t =    38.86s     Check for interrupting elements affecting "Buy or Pass" Application
+    t =    38.90s     Synthesize event
+    t =    39.33s     Wait for com.alyadagec.app to idle
+    t =    39.33s Waiting 5.0s for "nameField" TextField to exist
+    t =    40.36s     Checking `Expect predicate `existsNoRetry == 1` for object "nameField" TextField`
+    t =    40.36s         Checking existence of `"nameField" TextField`
+    t =    40.42s Tap "nameField" TextField
+    t =    40.42s     Wait for com.alyadagec.app to idle
+    t =    40.42s     Find the "nameField" TextField
+    t =    40.46s     Check for interrupting elements affecting "nameField" TextField
+    t =    40.52s     Synthesize event
+    t =    40.82s     Wait for com.alyadagec.app to idle
+    t =    41.33s Type 'Wireless Earbuds' into "nameField" TextField
+    t =    41.33s     Wait for com.alyadagec.app to idle
+    t =    41.34s     Find the "nameField" TextField
+    t =    41.44s     Check for interrupting elements affecting "nameField" TextField
+    t =    41.50s     Synthesize event
+    t =    41.97s     Wait for com.alyadagec.app to idle
+    t =    41.97s Waiting 5.0s for "buyField" TextField to exist
+    t =    42.99s     Checking `Expect predicate `existsNoRetry == 1` for object "buyField" TextField`
+    t =    42.99s         Checking existence of `"buyField" TextField`
+    t =    43.05s Tap "buyField" TextField
+    t =    43.05s     Wait for com.alyadagec.app to idle
+    t =    43.05s     Find the "buyField" TextField
+    t =    43.12s     Check for interrupting elements affecting "buyField" TextField
+    t =    43.18s     Synthesize event
+    t =    43.20s         Scroll element to visible
+    t =    43.21s         Find the "buyField" TextField
+    t =    43.29s         Computed hit point {259.83333333333337, 168.33333333333331} after scrolling to visible
+    t =    43.58s     Wait for com.alyadagec.app to idle
+    t =    43.59s Type '39.99' into "buyField" TextField
+    t =    43.59s     Wait for com.alyadagec.app to idle
+    t =    43.60s     Find the "buyField" TextField
+    t =    43.67s     Check for interrupting elements affecting "buyField" TextField
+    t =    43.73s     Synthesize event
+    t =    44.02s     Wait for com.alyadagec.app to idle
+    t =    44.02s Waiting 5.0s for "sellField" TextField to exist
+    t =    45.05s     Checking `Expect predicate `existsNoRetry == 1` for object "sellField" TextField`
+    t =    45.05s         Checking existence of `"sellField" TextField`
+    t =    45.12s Tap "sellField" TextField
+    t =    45.12s     Wait for com.alyadagec.app to idle
+    t =    45.13s     Find the "sellField" TextField
+    t =    45.19s     Check for interrupting elements affecting "sellField" TextField
+    t =    45.26s     Synthesize event
+    t =    45.56s     Wait for com.alyadagec.app to idle
+    t =    45.56s Type '89.99' into "sellField" TextField
+    t =    45.56s     Wait for com.alyadagec.app to idle
+    t =    45.57s     Find the "sellField" TextField
+    t =    45.65s     Check for interrupting elements affecting "sellField" TextField
+    t =    45.72s     Synthesize event
+    t =    46.02s     Wait for com.alyadagec.app to idle
+    t =    46.02s Checking existence of `Keyboard (First Match)`
+    t =    46.04s Tap "Done" Button
+    t =    46.04s     Wait for com.alyadagec.app to idle
+    t =    46.04s     Find the "Done" Button
+    t =    46.11s     Check for interrupting elements affecting "keyboardDone" Button
+    t =    46.18s     Synthesize event
+    t =    46.49s     Wait for com.alyadagec.app to idle
+    t =    46.85s Waiting 3.0s for Keyboard (First Match) to not exist
+    t =    47.87s     Checking `Expect predicate `existsNoRetry == 0` for object Keyboard (First Match)`
+    t =    47.87s         Checking existence of `Keyboard (First Match)`
+    t =    48.05s Checking existence of `Keyboard (First Match)`
+    t =    48.20s Swipe up Target Application 'com.alyadagec.app'
+    t =    48.20s     Wait for com.alyadagec.app to idle
+    t =    48.21s     Find the Target Application 'com.alyadagec.app'
+    t =    48.24s     Check for interrupting elements affecting "Buy or Pass" Application
+    t =    48.30s     Synthesize event
+    t =    48.73s     Wait for com.alyadagec.app to idle
+    t =    49.20s Tap "saveButton" Button
+    t =    49.20s     Wait for com.alyadagec.app to idle
+    t =    49.21s     Find the "saveButton" Button
+    t =    49.25s     Check for interrupting elements affecting "saveButton" Button
+    t =    49.29s     Synthesize event
+    t =    49.59s     Wait for com.alyadagec.app to idle
+    t =    49.71s Checking existence of `Keyboard (First Match)`
+    t =    49.86s Tap "Saved" Button
+    t =    49.86s     Wait for com.alyadagec.app to idle
+    t =    49.87s     Find the "Saved" Button
+    t =    49.92s     Check for interrupting elements affecting "list.bullet" Button
+    t =    49.96s     Synthesize event
+    t =    50.26s     Wait for com.alyadagec.app to idle
+    t =    50.85s Waiting 5.0s for Any (First Match) to exist
+    t =    51.87s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    51.87s         Checking existence of `Any (First Match)`
+    t =    52.05s Added attachment named '03-saved'
+    t =    52.05s Checking existence of `Keyboard (First Match)`
+    t =    52.12s Tap "Settings" Button
+    t =    52.12s     Wait for com.alyadagec.app to idle
+    t =    52.12s     Find the "Settings" Button
+    t =    52.15s     Check for interrupting elements affecting "gearshape" Button
+    t =    52.17s     Synthesize event
+    t =    52.47s     Wait for com.alyadagec.app to idle
+    t =    53.07s Waiting 5.0s for Any (First Match) to exist
+    t =    54.09s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    54.09s         Checking existence of `Any (First Match)`
+    t =    54.32s Added attachment named '04-settings'
+    t =    54.32s Checking existence of `Keyboard (First Match)`
+    t =    54.47s Tap "Saved" Button
+    t =    54.47s     Wait for com.alyadagec.app to idle
+    t =    54.47s     Find the "Saved" Button
+    t =    54.53s     Check for interrupting elements affecting "list.bullet" Button
+    t =    54.57s     Synthesize event
+    t =    54.87s     Wait for com.alyadagec.app to idle
+    t =    55.35s Tap "Export CSV" Button
+    t =    55.35s     Wait for com.alyadagec.app to idle
+    t =    55.37s     Find the "Export CSV" Button
+    t =    55.41s     Check for interrupting elements affecting "Export CSV" Button
+    t =    55.44s     Synthesize event
+    t =    55.73s     Wait for com.alyadagec.app to idle
+    t =    56.16s Waiting 5.0s for Any (First Match) to exist
+    t =    57.17s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    57.17s         Checking existence of `Any (First Match)`
+    t =    59.33s Added attachment named '05-pro'
+    t =    59.33s Tear Down
+Test Case '-[AlYaDaGecUITests.ScreenshotTests test_appStoreScreenshots]' passed (59.619 seconds).
+Test Suite 'ScreenshotTests' passed at 2026-11-04 05:06:14.189.
+	 Executed 1 test, with 0 failures (0 unexpected) in 59.619 (59.619) seconds
+Test Suite 'AlYaDaGecUITests.xctest' passed at 2026-11-04 05:06:14.189.
+	 Executed 1 test, with 0 failures (0 unexpected) in 59.619 (59.620) seconds
+Test Suite 'All tests' passed at 2026-11-04 05:06:14.190.
+	 Executed 1 test, with 0 failures (0 unexpected) in 59.619 (59.621) seconds
+2026-11-04 05:06:14.637 xcodebuild[2400:12287] [MT] IDETestOperationsObserverDebug: 78.570 elapsed -- Testing started completed.
+2026-11-04 05:06:14.637 xcodebuild[2400:12287] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-04 05:06:14.637 xcodebuild[2400:12287] [MT] IDETestOperationsObserverDebug: 78.570 sec, +78.570 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/Library/Developer/Xcode/DerivedData/AlYaDaGec-ccgfaygmsrdpwsgxrbapkwkteicb/Logs/Test/Test-Screenshots-2026.11.04_05-04-27-+0000.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
