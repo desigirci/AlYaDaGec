@@ -13,13 +13,17 @@
 		1A76674882CAAB4846F0D8EB /* CalculateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A270227A0F90D80770EAA6 /* CalculateView.swift */; };
 		253F64A65B8FF1478B02BCE6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E59A259ADF1AED6E2CD1A177 /* Assets.xcassets */; };
 		3A0001BFE97253EBA1F42656 /* SaveActionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8101890B1534DC662C2DDEFC /* SaveActionTests.swift */; };
+		46AFE5CA7F46E3565A57BCBC /* LookupFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 225FAE74353C505696EBA22B /* LookupFlowTests.swift */; };
 		4E694A1D98B7BAF410ED8B3B /* KeyboardHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9839CF68C1281341FE92E1B /* KeyboardHelpers.swift */; };
+		4EA1AC261474193386C9F416 /* PriceCheckSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 883BB447E5C0483797CF9F21 /* PriceCheckSheet.swift */; };
 		6F9424B76092F42B148B94B8 /* PrivacyManifestTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BAD4456C984DA5725738621 /* PrivacyManifestTests.swift */; };
 		74411178264C37FC710EC9FB /* AlYaDaGecApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAFC197C31700A8EEEF4D3FC /* AlYaDaGecApp.swift */; };
+		74950C08072A81508ABE27C4 /* ProductCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 130FB957C904F12C2E401707 /* ProductCard.swift */; };
 		7D821E1D90EE6D9FFA5B8F84 /* ResultCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF595B7557227C98D508EDA9 /* ResultCard.swift */; };
 		7E5E71D41C00DB0B4D38DF04 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5446D76441480CA4EEEBDE9 /* SettingsView.swift */; };
 		96D6CACD1EA5979C8D6E4894 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4DF9A8CD7AD0858208F6DA5 /* RootView.swift */; };
 		9800E780B5ECAB31C6AE2B69 /* SavedDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F783F8108EBD2E4601FC332 /* SavedDetailView.swift */; };
+		A4D67602A0C1479ED7F36E78 /* ProductLookupClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 324BCDB32CCE4425F9DD3AC9 /* ProductLookupClient.swift */; };
 		A6E09AED2FC53063C60F4D75 /* SaveAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D402D903080D462742040C7 /* SaveAction.swift */; };
 		ABA12C60DA5849D48CAC6C9B /* AlYaDaGecCore in Frameworks */ = {isa = PBXBuildFile; productRef = C604BFCF1BB1ACADF450DFCF /* AlYaDaGecCore */; };
 		B2842DE0F8AA385FF14B7508 /* AlYaDaGecCore in Frameworks */ = {isa = PBXBuildFile; productRef = D2C79CE628175BB942628028 /* AlYaDaGecCore */; };
@@ -30,6 +34,7 @@
 		C48B8114B94CC51CF60A48B4 /* SettingsModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CABDC9C6081D6461D6FE178 /* SettingsModelTests.swift */; };
 		C5C475C1E0F6BC9941369650 /* CalculateViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DFDA47340EFBB86E4A6BFE8 /* CalculateViewModelTests.swift */; };
 		CAD6CFB49B1EEFEE1A5D0A44 /* CSVFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A98E743F7F46233EED75AA4 /* CSVFile.swift */; };
+		DBBEB8DB7B95DFAD096A9655 /* ProductLookupClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B7FA24E62700A3C4C1042D4 /* ProductLookupClientTests.swift */; };
 		DD346C163DB5B7DF67C31CDD /* SavedItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47AAEE7AEEE6E7B1704D83C0 /* SavedItem.swift */; };
 		DF55E452363FE56764B2BF71 /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 9E83105BE486DA069F4ECE8A /* Products.storekit */; };
 		F22F4D4C3A8182038B5B77F7 /* CalculateViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6363A01C699B2AFB435B415 /* CalculateViewModel.swift */; };
@@ -56,8 +61,11 @@
 
 /* Begin PBXFileReference section */
 		028700010F7CB138B3192368 /* AlYaDaGec.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AlYaDaGec.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		130FB957C904F12C2E401707 /* ProductCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCard.swift; sourceTree = "<group>"; };
 		1CABDC9C6081D6461D6FE178 /* SettingsModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsModelTests.swift; sourceTree = "<group>"; };
+		225FAE74353C505696EBA22B /* LookupFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LookupFlowTests.swift; sourceTree = "<group>"; };
 		25A32A1767998856E9A70515 /* AlYaDaGecUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AlYaDaGecUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		324BCDB32CCE4425F9DD3AC9 /* ProductLookupClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductLookupClient.swift; sourceTree = "<group>"; };
 		401EA20C69714FC44137BF38 /* SavedItemTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedItemTests.swift; sourceTree = "<group>"; };
 		47AAEE7AEEE6E7B1704D83C0 /* SavedItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedItem.swift; sourceTree = "<group>"; };
 		4DE1748948C6E95C6A57B55B /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
@@ -69,8 +77,10 @@
 		735A7AEB8D4709CB9232230F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		79F7EBCDDC852F01DDAA77A6 /* SettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsModel.swift; sourceTree = "<group>"; };
 		7A98E743F7F46233EED75AA4 /* CSVFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVFile.swift; sourceTree = "<group>"; };
+		7B7FA24E62700A3C4C1042D4 /* ProductLookupClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductLookupClientTests.swift; sourceTree = "<group>"; };
 		7BAD4456C984DA5725738621 /* PrivacyManifestTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyManifestTests.swift; sourceTree = "<group>"; };
 		8101890B1534DC662C2DDEFC /* SaveActionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveActionTests.swift; sourceTree = "<group>"; };
+		883BB447E5C0483797CF9F21 /* PriceCheckSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceCheckSheet.swift; sourceTree = "<group>"; };
 		8D402D903080D462742040C7 /* SaveAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveAction.swift; sourceTree = "<group>"; };
 		9B2BC09399B34EF0028FA8DB /* BarcodeScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeScannerView.swift; sourceTree = "<group>"; };
 		9D257D3899AED8DB4F227DF4 /* ProStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProStoreTests.swift; sourceTree = "<group>"; };
@@ -112,7 +122,9 @@
 			isa = PBXGroup;
 			children = (
 				5DFDA47340EFBB86E4A6BFE8 /* CalculateViewModelTests.swift */,
+				225FAE74353C505696EBA22B /* LookupFlowTests.swift */,
 				7BAD4456C984DA5725738621 /* PrivacyManifestTests.swift */,
+				7B7FA24E62700A3C4C1042D4 /* ProductLookupClientTests.swift */,
 				9D257D3899AED8DB4F227DF4 /* ProStoreTests.swift */,
 				8101890B1534DC662C2DDEFC /* SaveActionTests.swift */,
 				401EA20C69714FC44137BF38 /* SavedItemTests.swift */,
@@ -131,6 +143,16 @@
 				8C3F88B06F7A9908F91B6C4C /* StoreKit */,
 				B4DD94A88C74D4F08BACDEFE /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		2CEAF168824D9FB743D1DBCB /* Lookup */ = {
+			isa = PBXGroup;
+			children = (
+				883BB447E5C0483797CF9F21 /* PriceCheckSheet.swift */,
+				130FB957C904F12C2E401707 /* ProductCard.swift */,
+				324BCDB32CCE4425F9DD3AC9 /* ProductLookupClient.swift */,
+			);
+			path = Lookup;
 			sourceTree = "<group>";
 		};
 		31A91825AE6E09DB30799EC8 /* Settings */ = {
@@ -152,6 +174,7 @@
 				735A7AEB8D4709CB9232230F /* PrivacyInfo.xcprivacy */,
 				D4DF9A8CD7AD0858208F6DA5 /* RootView.swift */,
 				B75186AE89C92E2889A77B4E /* Calculate */,
+				2CEAF168824D9FB743D1DBCB /* Lookup */,
 				CAAD0A2BA5B0F4CB3D5287CD /* Models */,
 				69102A56E77F557E8E45236E /* Pro */,
 				91E16CEBDBEEEF8AEFE49576 /* Saved */,
@@ -312,6 +335,10 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
+					027C56677A4DA7D21CF76E4D = {
+						DevelopmentTeam = 898VAP75LJ;
+						ProvisioningStyle = Automatic;
+					};
 					554CEC5A4E309EC4D3092D1D = {
 						TestTargetID = 027C56677A4DA7D21CF76E4D;
 					};
@@ -367,8 +394,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				C5C475C1E0F6BC9941369650 /* CalculateViewModelTests.swift in Sources */,
+				46AFE5CA7F46E3565A57BCBC /* LookupFlowTests.swift in Sources */,
 				6F9424B76092F42B148B94B8 /* PrivacyManifestTests.swift in Sources */,
 				0E08A0698F6FFC649A4642D5 /* ProStoreTests.swift in Sources */,
+				DBBEB8DB7B95DFAD096A9655 /* ProductLookupClientTests.swift in Sources */,
 				3A0001BFE97253EBA1F42656 /* SaveActionTests.swift in Sources */,
 				139CF60187FB840DCBBB4190 /* SavedItemTests.swift in Sources */,
 				C48B8114B94CC51CF60A48B4 /* SettingsModelTests.swift in Sources */,
@@ -386,7 +415,10 @@
 				F22F4D4C3A8182038B5B77F7 /* CalculateViewModel.swift in Sources */,
 				4E694A1D98B7BAF410ED8B3B /* KeyboardHelpers.swift in Sources */,
 				C1B4FBAB8AADBEAC497B69F0 /* PaywallView.swift in Sources */,
+				4EA1AC261474193386C9F416 /* PriceCheckSheet.swift in Sources */,
 				B45D5C4108F8DF3F0C377B6D /* ProStore.swift in Sources */,
+				74950C08072A81508ABE27C4 /* ProductCard.swift in Sources */,
+				A4D67602A0C1479ED7F36E78 /* ProductLookupClient.swift in Sources */,
 				7D821E1D90EE6D9FFA5B8F84 /* ResultCard.swift in Sources */,
 				96D6CACD1EA5979C8D6E4894 /* RootView.swift in Sources */,
 				A6E09AED2FC53063C60F4D75 /* SaveAction.swift in Sources */,
@@ -444,6 +476,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 898VAP75LJ;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = AlYaDaGec/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -461,6 +495,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 898VAP75LJ;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = AlYaDaGec/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
